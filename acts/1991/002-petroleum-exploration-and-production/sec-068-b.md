@@ -1,0 +1,28 @@
+# 68B. Establishment of trust funds by holders of production licences for purpose of decommissioning facilities on cessation of production operations
+(1) The holder of a production licence shall, on a date determined by the Minister by notice in writing to such holder, which shall be date not earlier than the date on which 50 per cent of the estimated recoverable reserves of petroleum in the production area would have been produced, establish a trust fund in accordance with the provisions of subsection (3) -
+(a) into which shall be deposited annually, not later than 30 days after the end of each calendar year, such amount in such freely convertible currency as may be determined by the board of trustees which, when accumulated with other amounts already paid into the fund, including interest earned on such amounts, and with the other amounts estimated to be paid into the fund in future years, represents the estimated future costs of decommissioning the facilities in the production area on cessation of production operations in such area and the costs of the administration of the trust fund, and which shall be calculated in accordance with a formula, based on the levels of production, as may from time to time be determined by the Minister by notice in the Gazette; and
+(b) out of which shall be paid the costs of such decommissioning and the costs of the administration of the affairs of the trust fund in such manner as may be prescribed in the trust deed.
+(2) A separate trust fund shall be established mutatis mutandis in accordance with the provisions of subsection (1) in respect of the decommissioning of the facilities in any area outside the production area where facilities are used in connection with the production operations of the holder of the production licence in question.
+(3) Subject to the provisions of subsection (4), the trust deed establishing the trust funds referred to in subsections (1) and (2) shall be approved by the Minister after consultation with the Minister responsible for finance, and shall provide, subject to the provisions of this section, for -
+(a) the appointment and functions of a board of trustees in respect of each trust fund;
+(b) the winding up of each trust fund.
+(4) (a) The trust funds referred to in subsections (1) and (2) shall each be managed by a board of trustees consisting of such equal number of persons, not fewer than four members, as may be determined by mutual agreement between the Minister and the holder of the licence concerned of which one-half shall be nominated by the Minister and the other half shall be nominated by the holder of the licence concerned.
+(b) The Minister shall designate from amongst the members nominated by him or her one member who shall be the chairperson and another such member to be the vice- chairperson of the board of trustees.
+(5) A board of trustees referred to in subsection (4) shall -
+(a) open in respect of the trust fund a secure interest-yielding account at such reputable financial institution as may be determined by the board and approved by the Minister after consultation with the Minister responsible for finance;
+(b) review the state of the trust fund at least once a year;
+(c) determine, in accordance with the formula determined in terms of subsection (l)(a), the amount to be deposited into the trust fund each year and notify the holder of the licence concerned in writing of the amount so determined;
+(d) report to the Minister in such form as may be determined by the Minister within 30 days at the end of each calendar year on the state of the trust fund, and submit a copy of such report to the holder of the production licence concerned.
+(6) (a) No amount other than -
+(i) an amount in respect of expenditure incurred in relation to the decommissioning of facilities in accordance with the decommissioning plan in the area in respect of which the trust fund has been established;
+(ii) the expenditure incurred in accordance with subsection (9); and
+(iii) the costs of the administration of the affairs of the trust fund,
+shall be paid out of the trust fund.
+(b) No expenditure referred to in paragraph (a)(i) shall be incurred as a charge against the trust fund, except with the prior approval of all the members of the board of trustees.
+(c) No amounts shall be paid out of the trust fund without the approval of at least one member of the board nominated by the Minister and one such member nominated by the holder of the production licence in question.
+(7) In the event of the winding up of a trust fund referred to in this section any claim against such fund in respect of expenditure incurred for purposes of the decommissioning in question shall rank pari passu and preferent to any other claim and abate in equal proportion.
+(8) (a) The board of trustees referred to in subsection (4) shall meet at least once in every calendar year at such place and time as may be determined by the chairperson of the board.
+(b) The majority of the members of the board shall form a quorum for a meeting of the board.
+(c) A decision of the majority of the members present at a meeting of the board shall be a decision of the board: Provided that in the event of an equality of votes the chairperson shall have a casting vote in addition to his deliberative vote.
+(9) The members of the board shall not receive any remuneration but may be paid out of the trust fund, at a tariff which may be determined by the board, their reasonable expenditure for travelling and subsistence actually incurred while engaged on the business of the board.
+[section 68B inserted by Act 24 of 1998]
