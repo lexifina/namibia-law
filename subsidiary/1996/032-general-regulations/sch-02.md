@@ -1,0 +1,6 @@
+# Annexure B
+FEES (regulation 31)
+The fees payable in respect of proceedings before the Tribunal are as set out below in the second column opposite the type of proceeding set out in the first column:
+Type of proceeding Fees payable N$ 1. Notice of reference or application (Form 1, 2, 3, 4 or 5) ...................................
+30 2. Notice of objection (Form 6 or 7) ............... 10 3. Notice requesting hearing (Form 8) ............ 35 4. Interlocutory application ............................. 10 5. Notice of objection to an interlocutory application ...................................................
+10
