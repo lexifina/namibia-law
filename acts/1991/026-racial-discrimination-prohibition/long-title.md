@@ -1,0 +1,2 @@
+# Long title
+To render criminally punishable, in pursuance of the provisions of Article 23 of the Namibian Constitution, certain acts and practices of racial discrimination and apartheid in relation to public amenities, the provision of goods and services, immovable property, educational and medical institutions, employment, associations, religious services, and involving the incitement of racial disharmony and victimisation; to amend the Liquor Ordinance, 1969 and the Admission of Persons to Namibia Regulation Act, 1972; and to provide for matters incidental thereto.
