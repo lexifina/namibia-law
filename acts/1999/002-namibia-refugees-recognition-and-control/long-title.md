@@ -1,0 +1,2 @@
+# Long title
+To make provision for the recognition and control of refugees in Namibia; to give effect to certain provisions of the United Nations Convention Relating to the Status of Refugees of 28 July 1951, the Protocol Relating to the Status of Refugees of 31 January 1967 and the Organization of African Unity Convention Governing the Specific Aspects of Refugee Problems in Africa of 10 September 1969; and to provide for matters incidental thereto.
