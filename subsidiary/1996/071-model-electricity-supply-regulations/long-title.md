@@ -1,0 +1,5 @@
+# Long title
+Payment of charges 12. Charges in case of improper use 13. Payment for electricity upon amendment of charges 14. Charges for rendering service of electricity supply 15. Determination of quantity of electricity supplied 16. Objection to account rendered by Council for electricity supplied 17. Complete failure of meter to register supply 18. Termination of contract of supply 19. Removal of service connection
+20. Suspension of electricity supply 21. Load reduction 22. Resale of electricity by consumers 23. Temporary supply of electricity 24. Non-liability of the Council 25. Temporary disconnection and reconnection 26. Medium voltage switchgear and equipment 27. Provision of accommodation for transformer substation 28. Requirements for substation chamber 29. Low voltage supply 30. Standby supply
+PART 2 SERVICE CONNECTION AND SERVICE APPARATUS
+31. Service connection 32. Internal portion of service connection 33. External portion of service connection 34. Requirements in relation to service connection 35. Circuit breakers 36. Accommodation for service apparatus 37. Ownership of service apparatus and other equipment
