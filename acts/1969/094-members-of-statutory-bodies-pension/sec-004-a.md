@@ -1,0 +1,3 @@
+# 4A. Presumption
+If the Minister, after such enquiry as he may deem fit, certifies in writing that he is satisfied that any person who has, during the period stated in such certificate, simultaneously served on two or more statutory bodies in a paid capacity, was during ordinary office hours usually engaged in the affairs of any of such statutory bodies, such person shall for the purposes of this Act be deemed to have served during the period so stated in a full-time paid capacity on one statutory body.
+[Section 4A is inserted by Act 100 of 1979, with this insertion deemed to have come into force on 1 June 1979 (section 31(a) of Act 100 of 1979).]
