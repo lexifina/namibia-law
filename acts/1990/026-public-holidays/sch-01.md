@@ -1,0 +1,2 @@
+# Schedule
+New Year’s Day Good Friday Easter Monday Independence Day (the twenty-first day of March) Workers Day (the first day of May) Cassinga Day (the fourth day of May) Ascension Day Africa Day (the twenty-fifth day of May) Heroes Day (the twenty-sixth day of August) Day of the Namibian Women and International Human Rights Day (the tenth day of December) [The name of this public holiday is substituted by Act 16 of 2004.] Christmas Day (the twenty-fifth day of December) Family Day (the twenty-sixth day of December).
