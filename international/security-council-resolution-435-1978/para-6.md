@@ -1,0 +1,1 @@
+6. Declares that all unilateral measures taken by the illegal administration in Namibia in relation to the electoral process, including unilateral registration of voters, or transfer of power, in contravention of resolutions 385 (1976), 431 (1978) and the present resolution, are null and void;

@@ -1,0 +1,1 @@
+4. Welcomes the preparedness of the South West Africa People's Organization to co-operate in the implementation of the Secretary-General's report, including its expressed readiness to sign and observe the cease-fire provisions as manifested in the letter from its President of 8 September 1978;

@@ -1,0 +1,1 @@
+2. Reiterates that its objective is the withdrawal of South Africa's illegal administration from Namibia and the transfer of power to the people of Namibia with the assistance of the United Nations in accordance with Security Council resolution 385 (1976);
