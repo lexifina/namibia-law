@@ -1,0 +1,2 @@
+# Long title
+To provide for the establishment of a Namibian Council for Professional Land Surveyors, Technical Surveyors and Survey Technicians, and for its powers and functions; to provide for the registration of professional land surveyors, apprentice land surveyors, technical surveyors, apprentice technical surveyors, survey technicians and apprentice survey technicians, and to regulate their qualification, professional conduct and practice; and to provide for other matters connected therewith.
