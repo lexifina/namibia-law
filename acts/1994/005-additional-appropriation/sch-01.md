@@ -1,0 +1,3 @@
+# Schedule
+VOTE AMOUNT APPROPRIATED NO. TITLE 01 President 43 000 03 Parliament 1 026 000 05 Civic Affairs 194 000 06 Police and Prisons 5 000 000 09 Finance 3 946 000 10 Education and Culture 64 000 000 12 Information and Broadcasting 155 000 13 Health and Social Services 45 000 000 15 Mines and Energy 5 250 000 16 Justice 842 000 17 Regional and Local Government and Housing 1 115 000 18 Wildlife, Conservation and Tourism 1 165 000 19 Trade and Industry 90 000 20 Agriculture and Rural Development 14 000 000 21 Water Affairs 23 223 000 23 Works 12 960 000 25 Lands, Resettlement and Rehabilitation 400 000 26 National Planning Commission 1 100 000
+TOTAL 179 509 000
