@@ -1,0 +1,3 @@
+# 8A. Suppression of illicit traffic in drugs on board ships in territorial waters
+If the Minister on reasonable grounds suspects that the provisions of the Abuse of Dependence-producing Substances and Rehabilitation Centres Act, 1971 (Act No. 41 of 1971), relating to dependence-producing drugs are or have been contravened, any person on board a foreign ship in the territorial sea or in relation to any such drug carried by such ship, such ship and its cargo and such person may for the purpose of applying the said provisions be dealt with mutatis mutandis as provided in section 9 (1) and (2) of this Act.
+[section 8A inserted by Act 5 of 1983]
