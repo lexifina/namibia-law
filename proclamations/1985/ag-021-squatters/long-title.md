@@ -1,0 +1,5 @@
+# Long title
+by the ADMINISTRATOR-GENERAL FOR THE TERRITORY OF SOUTH WEST AFRICA
+PROVISIONS APPLICABLE IN RELATION TO THE PREVENTION AND TERMINATION OF UNLAWFULL SQUATTING AND MATTERS INCIDENTAL THERETO
+[The word “unlawful” is misspelt in the Official Gazette, as reproduced above.]
+(Approved by the State President on 25 April 1985)
