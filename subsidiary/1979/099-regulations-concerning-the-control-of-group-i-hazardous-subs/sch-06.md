@@ -1,0 +1,5 @@
+# Annexure E
+REGISTER OF GROUP I-HAZARDOUS SUBSTANCES IN ACCORDANCE WITH REGULATION 6(1) OF THE REGULATIONS IN TERMS OF THE HAZARDOUS SUBSTANCES ORDINANCE, 1974 (ORDINANCE 14 OF 1974)
+Name and Trade Name of Group I-Hazardous Substance: .................................................................................................. Details of Purchases and Receipts Details of Sales: Date Name and address of Supplier Quantity Date Full name and address of purchaser and when purchaser does not personally receive, name of the recipient** Quantity Purpose for which it will be applied Licence No. (where applicable) Signature of purchaser or recipient*
+* and where applicable, also the signature of the person who knows the buyer and the recipient. ** in cases where a buyer identifies himself by means of an identity document, his identity number must also be filled in here. This Register shall be balanced quarterly so as to show clearly the quantities of each substance remaining in stock on the last day of March, June, September and December.
+Continued on page .....
