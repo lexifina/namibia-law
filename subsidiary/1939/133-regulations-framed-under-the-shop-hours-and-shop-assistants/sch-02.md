@@ -1,0 +1,6 @@
+# Schedule B
+ATTENDANCE REGISTER
+NAME OF ASSISTANT: ........................................................................
+MONTH: ................................... YEAR: .................................................
+ENTRIES TO BE MADE BY ASSISTANT:
+Date and Day of week. Signatures. Time of commencing work. Meal times. Time of Finishing work. Total number of hours. Remarks (if any). Morning Midday Evening Off on Off on Off on Each Day Each Week Assis tant. Employer. Shop Inspector
