@@ -1,0 +1,5 @@
+# Long title
+To amend the Afrikaans text of the Medical, Dental and Pharmacy Act, 1928; the Magistrates’ Courts Act, 1944; the Rents Act, 1950; the Boxing and Wrestling Control Act, 1954; the Criminal Procedure Act, 1955; the Official Secrets Act, 1956; the Prisons Act, 1959; the Children's Act, 1960; the Republic of South Africa Constitution Act, 1961; the Extradition Act, 1962; the Rural Coloured Areas Act, 1963; the Coloured Persons Representative Council Act, 1964; the Hotels Act, 1965; to apply the provisions of the Indecent or Obscene Photographic Matter Act, 1967, to the territory of South-West Africa; to amend the Land Bank Amendment Act, 1969; to provide for the cancellation of certain
+title deed restrictions, and for privilege arising out of the interests of the State or public security; and to provide for incidental matters.
+[The only provision of this Act independently applicable to South West Africa is “to provide… for privilege arising out of the interests of the State or public security”.]
+(English text signed by the State President) (Assented to 20th June, 1969)
