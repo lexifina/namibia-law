@@ -1,0 +1,2 @@
+# Long title
+To establish a National Housing Advisory Committee and to define the powers, duties and functions of that Committee; to provide for the establishment of Housing Revolving Funds by local authority councils and regional councils; to regulate the allocation of moneys to, and the administration of, Housing Revolving Funds; to provide for the establishment of Decentralised Build Together Committees and to define the powers, duties and functions thereof; and to provide for matters incidental thereto.
