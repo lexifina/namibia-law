@@ -1,0 +1,7 @@
+# 68D. Obligations and rights of holders of production licences in relation to decommissioning plans
+(1) The holder of a production licence shall, on cessation of production operations in the production area or any area outside such area where any facilities are used in connection with such production operations, act in accordance with the decommissioning plan prepared or, where applicable, revise or amended in terms of this Act in respect of any such area.
+(2) If a holder of a production licence referred to in subsection (1) fails to comply with the provisions of that subsection, the Minister may cause such steps to be taken as may be necessary to comply with such holder’s obligations in terms of the decommissioning plan in question, and may recover the costs incurred in connection with such decommissioning from the relevant trust fund established in terms of section 68B.
+(3) The holder of a production licence shall -
+(a) be responsible for meeting the full costs of decommissioning in accordance with the decommissioning plan, notwithstanding that there may be a shortfall between such full costs and the accumulated amount in the trust fund;
+(b) be entitled to receive payment of any surplus in the trust fund in question after all expenditure in relation to the decommissioning of facilities has been paid, less such amount as may be payable on such surplus in terms of the provisions of the Petroleum (Taxation) Act, 1991 (Act No. 3 of 1991).
+[section 68D inserted by Act 24 of 1998]
