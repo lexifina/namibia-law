@@ -1,0 +1,3 @@
+# 7B. Objections
+Any official or municipal authority, association, institution or person wishing to object to the registration of any heraldic representation, name, special name or uniform or to the amendment or deletion of a registered heraldic representation, name, special name or uniform on the grounds that such registration, amendment or deletion would encroach upon rights to which it or he is legally entitled, shall lodge such objection with the bureau in such manner and within such period as the bureau may by notice in the Gazette determine.
+[section 7B inserted by Act 54 of 1969 and amended by Act 63 of 1980]
