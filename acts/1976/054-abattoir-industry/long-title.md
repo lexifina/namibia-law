@@ -1,0 +1,3 @@
+# Long title
+To provide for control over all matters in connection with the siting, erection, use, alteration, closing, management and conduct of, and the performance of services at, abattoirs; the co- ordination and rationalization of all such matters; the giving of advice on such matters to the Minister and certain other persons and for that purpose to establish a commission; the establishment of a corporation with the power to erect, hire or acquire abattoirs in the general interest, and to manage and conduct such abattoirs on a utility basis and in an orderly, economical and effective manner; and to provide for incidental matters.
+(Afrikaans text signed by the State President) (Assented to 29 March 1976)
