@@ -1,0 +1,15 @@
+# Long title
+automatically if they are adopted by a two-thirds majority of those present and voting at the Assembly of the International Maritime Organisation, unless more than one-third of the contracting parties enter objections to the amendment in question within a stated time period. The Convention has been amended pursuant to this procedure in 1981, 1987, 1989, 1993, 2001, 2007 and 2013. For up-to-date information on amendments to the Convention, consult the IMO website at <www.imo.org/en/About/Conventions/StatusOfConventions/Pages/Default.aspx>. These amendments are not reflected in the Schedule.
+The text presented below follows the Government Gazette in cases where it differs from the Convention. The Convention hyphenates “sub-paragraph”, while the Gazette does not. The Convention hyphenates the term “sound-signalling appliance”, while the Gazette does not. The Gazette uses both the UK spellings “organisation” and “authorised” and the US spellings “organization” and “authorized”, while the Convention uses the US spellings only. Both the Convention and the Gazette sometimes writes numbers as words (for example, “twelve”) or numerals (for example, “12”) – and the two documents are not always consistent with each other on this point. The capitalisation of some paragraphs and subparagraphs in the Gazette is inconsistent with the capitalisation in the Convention. The Gazette uses both dashes and colons before subparagraph lists, whereas the Convention generally uses colons. The Gazette sometimes separates list items with full stops and capitalises the next word, while at other times it separates list items with semi- colons and does not capitalise the next word; the Convention generally separates list items with semi-colons and does not capitalise the first word of each list item. The Gazette uses a comma for a decimal point, whereas the Convention uses a full stop. These discrepancies have not been individually annotated. There are also a few other minor differences in format between the Convention and the Gazette which are inconsequential and have not been annotated.]
+The Parties to the present Convention,
+DESIRING to maintain a high level of safety at sea;
+MINDFUL of the need to revise and bring up to date the International Regulations for Preventing Collisions at Sea annexed to the Final Act of the International Conference on Safety of Life at Sea, 1960;
+HAVING CONSIDERED those Regulations in the light of developments since they were approved;
+HAVE AGREED as follows:
+ARTICLE I
+General obligations
+The Parties to the present Convention undertake to give effect to the Rules and other Annexes constituting the International Regulations for Preventing Collisions at Sea, 1972, (hereinafter referred to as “the Regulations”) attached hereto.
+[The year “1972” is followed by a comma in the Government Gazette, as reproduced above. There is no comma in the Convention.]
+ARTICLE II
+Signature, ratification, acceptance, approval and accession
+1. The present Convention shall remain open for signature until 1 June 1973 and shall thereafter remain open for accession.
