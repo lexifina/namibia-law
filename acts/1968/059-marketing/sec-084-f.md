@@ -1,0 +1,9 @@
+# 84F. Prohibition of the sale of a product other than a regulated product, except to or through specified persons
+(1) (a) The Minister may by notice in the Gazette prohibit any producer of a product in respect of which no scheme is in force and which is specified in such notice, from selling, generally or in an area defined in such notice, that product or any class, grade, quantity, or percentage thereof which the Minister may from time to time determine, except to or through the persons designated by the Minister and specified in the notice.
+(b) The Minister may designate any control board for the purposes of paragraph (a), and a control board so designated and specified in any such notice shall be deemed to have all such powers as it may require in order to give effect to the notice or the provisions of this section.
+(2) Any such notice which prohibits the sale of a product except through specified persons, may provide for -
+(a) the conduct by any or each of such persons or all such persons collectively and on a basis prescribed in the notice, of a pool for the sale of that product; or
+(b) the payment of the proceeds of quantities of that product sold by any such person, into an account to be administered by the Secretary or by any other specified person, and the distribution of the proceeds in the account, on a basis prescribed in the notice and after deduction of such amounts as may be indicated in the notice, among the producers who delivered that product for sale through such persons.
+(3) The ownership in any quantity of that product delivered for sale through a specified person shall forthwith vest in the person concerned.
+(4) The Minister may grant exemption on such conditions as he may determine, from the operation of any prohibition imposed by him under subsection (1).
+[section 84F inserted by Act 69 of 1970]

@@ -1,0 +1,4 @@
+# 60A. Fixing of rates for conveyance of regulated product
+(1) A scheme may empower its control board to prohibit with the approval of the Minister any person, or any person belonging to any class or group of persons, or any person other than a person belonging to any class or group of persons, from conveying any quantity of a product to which the scheme relates, or any class or grade thereof, at a rate other than or below or above a rate fixed by the board or calculated on a basis prescribed in the scheme or determined by the board.
+(2) Unless the scheme in question provides otherwise, a prohibition imposed under a power conferred by virtue of subsection (1) shall not apply to a co-operative society or co- operative company which in terms of its regulations conveys its members’ products and pools the costs of such conveyance among such members.
+[section 60A inserted by Act 69 of 1970]
