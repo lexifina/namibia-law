@@ -1,0 +1,10 @@
+# 4.
+If the Disciplinary Committee decides to hold a hearing:
+4.1 the Committee shall, subject to the provisions of the Act and these Rules, determine the manner in which the committee shall discharge its duties and all other matters relating to procedure;
+4.2 the Disciplinary Committee shall cause a written summons under the hand of the Secretary to be served upon the member complained against requiring him or her to appear before the Committee at the time and place and on the date specified in the summons;
+4.3 the summons shall set out the specific charge or charges of unprofessional or dishonourable or unworthy conduct made against the member concerned;
+4.4 if during the course of a hearing it should appear to the Committee that the member may have been guilty of unprofessional, dishonourable or unworthy conduct in respects other than those alleged in the summons, the Committee may amend or add to the charges contained in the summons in which event it shall inform the member of the amended charges and grant such adjournment, if any, as may be necessary to enable the member to prepare his or her defence;
+4.5 the Disciplinary Committee may appoint a legal practitioner to lead evidence, to cross-examine the member complained against and witnesses, and to present argument;
+4.6 the Disciplinary Committee may also cause any person to be summoned to appear at the hearing in the manner provided in section 39(2) of the Act;
+4.7 should the member complained against or any other person required to appear fail to appear pursuant to any summons, the Disciplinary Committee may, after 15 minutes have elapsed since the time fixed for the hearing, proceed with the enquiry in his or her absence. This power is in addition to and not in substitution for the penalties provided for in section 39(4) of the Act;
+4.8 if the Chairperson is absent from any meeting of the Disciplinary Committee the remaining members of the Committee shall appoint an acting Chairperson from amongst their number and any reference in these Rules to the Chairperson of the Committee shall be deemed to include a reference to an acting Chairperson.
