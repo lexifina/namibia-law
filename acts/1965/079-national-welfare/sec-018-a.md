@@ -1,0 +1,3 @@
+# 18A. Authority to collect contributions in Namibia in special circumstances
+Notwithstanding anything to the contrary in this Act contained, a welfare organization which is registered or deemed to be registered under this Act and which is precluded by the provisions thereof from collecting contributions in Namibia, may collect contributions in Namibia during the period specified in a certificate issued to it by an officer referred to in section 18 after he has satisfied himself that such organization renders or will render a real service to Namibia and its people.
+[section 18A inserted by Act 13 of 1971]
