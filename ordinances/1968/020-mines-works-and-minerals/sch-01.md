@@ -1,0 +1,4 @@
+# Schedule.
+No. and year of Law Title Extent of Repeal Ordinance 26 of 1954 Mines, Works and Minerals Ordinance, 1954 The whole Ordinance 4 of 1955 South West Africa Native Affairs Administration Or- dinance, 1955 Item (12) of First Schedule Ordinance 17 of 1955 Mines, Works and Minerals Amendment Ordinance, 1955 The whole Ordinance 31 of 1957 Mines, Works and Minerals Amendment Ordinance, 1957 The whole
+Ordinance 23 of 1959 Mines, Works and Minerals Amendment Ordinance, 1959 The whole Ordinance 25 of 1960 Mines, Works and Minerals Amendment Ordinance, 1960 The whole Ordinance 16 of 1961 Mines, Works and Minerals Amendment Ordinance, 1961 The whole Ordinance 31 of 1965 Mines, Works and Minerals Amendment Ordinance, 1965 The whole Ordinance 10 of 1967 Mines, Works and Minerals Amendment Ordinance, 1967 The whole Ordinance 22 of 1967 Mines, Works and Minerals Further Amendment Ordi- nance, 1967
+The whole
