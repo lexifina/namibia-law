@@ -1,0 +1,2 @@
+# Long title
+To provide for the recognition and establishment of community courts; to provide for the appointment of Justices and for clerks and messengers of court; to provide for the application of customary law by community courts; to provide for the jurisdiction of and procedure to be adopted by community courts; to provide for appeals from community courts to other courts; and to provide for connected and incidental matters.
