@@ -1,0 +1,4 @@
+# Annexure 2
+HOURLY RATES
+(i) Principal, partner, or director: Minimum hourly rates as determined by the Namibia Council for Architects and Quantity Surveyors; provided that this hourly rate shall be deemed to include establishment charges and charges in respect of time expended by clerical staff which shall therefore, not be chargeable separately.
+(ii) Salaried professional and technical staff: 15 cents per hour per N$100 or part thereof of the person’s total annual salary including regular bonus, if any, rounded off to the nearest dollar; provided that this hourly rate shall be deemed to include establishment charges and charges in respect of time expended by clerical staff which shall therefore not be charged separately: Provided that this hourly rate shall not exceed 15 cents per hour per N$100 or part thereof of the total annual salary attached to a Director’s grading in the Public Service, unless by prior agreement
