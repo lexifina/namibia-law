@@ -1,0 +1,3 @@
+# 31A. Validity of decision taken by, or act performed under authority of, a control board
+No decision taken by a control board or act performed under authority of a control board, shall be invalid by reason only of a vacancy on the board or of the fact that a person who is not entitled to sit as member of the board sat as a member at the time when the decision was taken or the act was authorized, if the decision was taken or the act was authorized by the requisite majority of the members of the board who were present at the time and entitled to sit as members.
+[section 31A inserted by Act 69 of 1970]

@@ -1,0 +1,7 @@
+# 83A. Inspection marks
+(1) The State President may, by proclamation in the Gazette, prescribe an inspection mark or marks for application to a product specified in the proclamation to indicate that a quantity of that product to which, or on the receptacle of which, any such mark has been applied, has been inspected on behalf of the Department of Agricultural Economics and Marketing and has at such inspection been found to comply with the requirements prescribed by or under this Act or with such requirements for a particular class or grade of such product, as the circumstances may require.
+(2) No person shall -
+(a) apply an inspection mark prescribed under subsection (1) to any product not specified in the proclamation prescribing such mark or to any receptacle containing such a product;
+(b) except under authority in writing granted by the Secretary, or otherwise than in accordance with the conditions or requirements determined by him and set out in the authorization, apply any such mark or any other representation purporting to indicate that a product has been inspected on behalf of the Department of Agricultural Economics and Marketing, to any product or to any receptacle containing any product.
+(3) The Secretary may at any time cancel any authority granted by him under subsection (2)(b), if the person to whom such authority was granted, has contravened or failed to comply with a condition or requirement thereof.
+[section 83A inserted by Act 31 of 1973]
