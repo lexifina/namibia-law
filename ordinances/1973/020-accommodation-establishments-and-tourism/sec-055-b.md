@@ -1,0 +1,30 @@
+# 55B. Powers of tourist officers
+(1) A tourist officer may exercise and perform all those powers, duties and functions granted to or imposed on him by or in terms of this Ordinance and may, in addition thereto, within a tourist recreation area -
+(a) at any time conduct any investigation which he deems necessary in order to determine whether the provisions of this Ordinance are being complied with;
+(b) at any reasonable time enter any bungalow, caravan stand or camping site in any tourist recreation area and any caravan and tent thereon and there conduct such inspection as he may deem necessary to ascertain whether the provisions of this Ordinance are being complied with: Provided that such tourist officer shall first audibly demand admission to the bungalow, caravan or tent in question and notify the purpose for which he seeks to enter such bungalow, caravan or tent;
+(c) at any time require any vehicle or other means of conveyance to be brought to a standstill, board such vehicle or other means of conveyance and search such vehicle or other means of conveyance and any container therein or thereupon and any person therein or thereupon if he has reasonable grounds to suspect that -
+(i) any tree, plant, shrub, herb or other object of botanical, zoological, geological, archaeological, historical or other scientific interest which was picked or collected in such tourist recreation area contrary to any provision of this Ordinance; or
+(ii) any furniture, fittings, towel, costume or other article belonging to the Administration which was removed or taken away from any bungalow, building, camping site or caravan stand in such tourist recreation area contrary to any provision of this Ordinance,
+is in or on such vehicle, other means of conveyance or container or in possession of such person, and seize such tree, plant, shrub, herb, other object of botanical, zoological, geological, archaeological, historical or other scientific interest, furniture, fittings, towel, costume or other article (hereinafter referred to as an article);
+(d) at any time question any person who, in his opinion, may be capable of furnishing any information which he may require in connection with the enforcement of any provision of this Ordinance or the commission of any offence in terms of this Ordinance, and for that purpose require any vehicle or other means of conveyance to be brought to a standstill;
+(e) demand his name and address from any person -
+(i) who has committed an offence in terms of this Ordinance, or who is reasonably suspected of having committed such an offence;
+(ii) who is reasonably considered to be able to give evidence in connection with an offence committed in terms of this Ordinance, or which is reasonably suspected of having been so committed;
+(f) at anytime seize anything (hereinafter referred to as an article) which in his opinion may afford evidence of the commission or suspected commission of an offence in terms of this Ordinance;
+[The word “anytime” should be written as two words: “any time”.]
+(g) at any time require any person who performs or has performed or is reasonably suspected of performing or having performed an act which may be performed solely under the authority of permission granted under this Ordinance, to exhibit such permission;
+(h) order any person who, in that tourist recreation area, in his opinion performs an act which -
+(i) is prohibited by or in terms of this Ordinance; or
+(ii) is or may be dangerous or causes or may cause damage, injury or inconvenience or gives or may give offence to other persons in that tourist recreation area,
+to stop performing such act immediately or within such period as may be determined by such tourist officer and to remove anything by means of which the said danger, damage, injury or inconvenience is or may be caused or the said offence is or may be given and may further -
+(aa) order any person who refuses or fails to stop performing any act in accordance with an order so given to him, to leave such tourist recreation area immediately along the shortest route to which the public have a right of access;
+(bb) remove and seize anything (hereinafter referred to as an article) which is not removed in accordance with an order given by a tourist officer under this paragraph;
+(i) at any time catch or destroy any animal which is or may be dangerous to man;
+(j) if it is necessary or he considers it necessary for the exercise of his powers or the performance of his duties or functions carry a fire-arm with him;
+(k) for the exercise of any power or the better performance of any duty or function take an interpreter or assistant, who shall be an officer, with him, and such interpreter or assistant shall, while acting under the lawful command and supervision of such tourist officer have the same powers, duties and functions as such tourist officer.
+(2) Any person who assaults or resists or hinders or impedes a tourist officer or the interpreter or assistant of a tourist officer in the exercise of his powers or the performance of his duties or functions or wilfully interferes with such tourist officer, assistant or interpreter, shall be guilty of an offence and liable on conviction to a fine not exceeding two hundred rand or to imprisonment for a period not exceeding six months or to both such fine and such imprisonment.
+(3) Any person who -
+(a) falsely pretends to be a tourist officer or the assistant or interpreter of a tourist officer;
+(b) refuses or fails to comply forthwith with any lawful order, direction, requirement or request given or put to him by a tourist officer or the assistant or interpreter of a tourist officer in the exercise of any power or the performance of any duty or function in terms of this Ordinance, or who furnishes untrue or misleading information when complying with any such order, direction, requirement or request,
+shall be guilty of an offence and liable on conviction to a fine not exceeding two hundred rand or to imprisonment for a period not exceeding six months or to both such fine and such imprisonment.
+[section 55B inserted by Ord. 5 of 1977]
