@@ -1,0 +1,2 @@
+# Long title
+To provide for the establishment of a Public Service Commission in pursuance of the provisions of Chapter 13 of the Namibian Constitution; the powers, functions and duties of the Commission; tenure of office, remuneration and other conditions of service of members of the Commission; the removal from office of and the vacation of office by, those members; the exercising, performance and delegation of the powers and functions of the Commission; the appointment and duties of staff of the Commission; and matters incidental thereto.
