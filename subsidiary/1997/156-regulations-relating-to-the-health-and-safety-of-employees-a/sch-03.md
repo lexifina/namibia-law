@@ -1,0 +1,9 @@
+# Annexure C
+1. FORMS: (1) FORM FB.1 Provisional Certificate of Permission to Work a Steam Boiler (2) FORM FB.2 Certificate of Permission to Work a Steam Boiler (3) FORM FB.3 Application for Permission to Erect and Work a Steam Boiler (4) FORM FB.4 Dimension Sheet of Boiler (5) FORM FB.5 Boiler Inspection Register
+PART III SAFETY OF MACHINERY
+120. Interpretation
+A. ELEVATORS
+121. Permission to erect or use elevator required 122. Application for permission to erect or use elevator 123. Issue of permission to erect or use elevator 124. Elevator register and record book 125. Fees 126. Returns 127. Examination and repairs 128. Inspection of elevator 129. Duties of user of an elevator 130. Authorised maximum load 131. Marking of elevator 132. Elevator operators 133. Hatchway enclosure 134. Hatchway landing doors 135. Hatchway door locks and contacts 136. Hatchway safety
+137. Guide rails 138. Buffers 139. Access to bottom of hatchway 140. Hatchway separation 141. Hatchway clearances 142. Over travel devices 143. Construction of counterpoise 144. Construction of elevator 145. Elevator doors and gates 146. Retiring cam 147. Alarm, stop-switch and lighting 148. Safety catches 149. Ropes 150. Rope connections 151. Precautions against rope slip 152. Overhead machinery 153. Brakes 154. Speed governor 155. Guards for moving parts 156. Elevator machinery room 157. Electrical installation 158. Goods elevators
+B. ESCALATORS
+159. Permission to erect or use escalator required 160. Application for permission to erect or use escalator 161. Issue of permission to erect or use escalator 162. Escalator inspection register and record book 163. Fees 164. Returns 165. Inspection of escalator 166. Duties of user of escalator 167. Safety devices 168. Brakes 169. Angle of inclination 170. Speed 171. Balustrades 172. Comb plates 173. Lighting 174. Electrical installation 175. Offences and penalties
