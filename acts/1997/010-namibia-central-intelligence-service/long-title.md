@@ -1,0 +1,2 @@
+# Long title
+To define the powers, duties and functions of the Namibia Central Intelligence Service; to provide for the continued existence of an account for that Service and for the utilisation and control of moneys in such account; to regulate the administration and control of that Service; to provide for the issue of directions authorising certain actions to be taken by that Service if the security of Namibia is threatened; and to provide for incidental matters.
