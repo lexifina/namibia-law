@@ -1,0 +1,5 @@
+# 18A. Disclosure of interest by council and committee members
+(1) A member of the council or a committee of the council shall not participate in the deliberations or vote on any matter which is the subject of consideration at a meeting of the council or the committee if, in relation to such matter, such member has any interest, whether direct or indirect, which precludes that member from performing the functions of a member in a fair, unbiased and proper manner.
+(2) If at any stage during a meeting of the council or a committee of the council it appears that a member has or may have an interest which may cause a conflict of interest to arise, that member shall forthwith and fully disclose the nature of such interest and leave the meeting so as to enable the remaining members to discuss such disclosure and determine whether that member is precluded from participating in such meeting by reason of a conflict of interest.
+(3) A disclosure by a member in accordance with subsection (2), and the decision taken by the remaining members in connection therewith, shall be recorded in the minutes of that meeting.
+[section 18A inserted by Act 16 of 2003]

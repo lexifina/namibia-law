@@ -1,0 +1,3 @@
+# 19B. Personal liability
+A member of the council or a committee of the council or the Manager, a staff member referred to in section 18B(3), or any other person to whom any power or duty has been delegated or assigned by the Minister, the Permanent Secretary, the council or the Manager, shall not be personally liable for any loss or damage arising out of, or in connection with, the performance of his or her functions under this Act, unless the loss or damage is due to anything done by him or her in bad faith or due to negligence, dishonesty or fraud on his or her part.
+[section 19B inserted by Act 16 of 2003]
