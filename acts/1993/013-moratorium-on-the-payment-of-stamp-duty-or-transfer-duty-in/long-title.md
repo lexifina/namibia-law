@@ -1,0 +1,2 @@
+# Long title
+To provide for the exemption from stamp duty or transfer duty in respect of certain acquisitions of marketable securities or property or the transfer of rights or obligations under mortgage bonds under a scheme for the rationalization of a group of companies and for the assessment of companies in any such group for income tax purposes in certain circumstances; and to provide for incidental matters.
