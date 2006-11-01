@@ -1,0 +1,3 @@
+# Schedule
+LAWS REPEALED
+COLUMN 1 COLUMN 2 COLUMN 3 No. and year of law Short title Extent of repeal Ordinance 20 of 1973 Accommodation Establishments and Tourism Ordinance, 1973 Sections 2 to 47A and paragraphs (b) to (1) of section 56(1) Ordinance 12 of 1975 Accommodation Establishments and Tourism Amendment Ordinance, 1975 The whole Ordinance 14 of 1977 Accommodation Establishments and Tourism Amendment Ordinance, 1977 The whole Ordinance 4 of 1978 Accommodation Establishments and Tourism Amendment Ordinance, 1978 The whole Ordinance 11 of 1978 Accommodation Establishments and Tourism Amendment Ordinance, 1978 The whole Ordinance 14 of 1979 Accommodation Establishments and Tourism Amendment Ordinance, 1979 The whole
