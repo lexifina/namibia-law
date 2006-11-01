@@ -1,0 +1,2 @@
+# Long title
+To provide for the continued existence of a body corporate established for the purpose of erecting, renting or acquiring abattoirs and other meat factories in the general interest, and to manage such abattoirs and other meat factories in an orderly, economical and effective manner; to provide for the change of the name of the said body corporate to that of “Meat Corporation of Namibia”; to define the objects, powers and duties of the Corporation; and to provide for matters incidental thereto.
