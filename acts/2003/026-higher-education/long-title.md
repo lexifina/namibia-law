@@ -1,0 +1,2 @@
+# Long title
+To regulate higher education; to provide for the establishment, objects, functions and composition of the National Council for Higher Education; to provide for the registration, deregistration and closure of private higher education institutions; to provide for the funding of public higher education institutions; to provide for the establishment and functions of a panel of enquiry into the affairs of higher education institutions; and to provide for matters incidental thereto.
