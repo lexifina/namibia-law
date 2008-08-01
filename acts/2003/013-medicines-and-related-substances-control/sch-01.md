@@ -1,0 +1,5 @@
+# Schedule
+LAWS REPEALED OR AMENDED (Section 47(1))
+[Act 8 of 2007 deleted the amendments which were contained in first row of the Schedule, and the amendment to section 47 by Act 8 of 2007 makes the amendments in the second and final row of that Schedule irrelevant. The remaining portions of the Schedule have no independent relevance.]
+No. and year of law Short title Extent of repeal or amendment
+[deleted by Act 8 of 2007] [deleted by Act 8 of 2007] [deleted by Act 8 of 2007] Act No. 101 of 1965 Medicines and Related Substances Control Act, 1965 The repeal of the whole Act No. 29 of l 968 Drugs Control Amendment Act, 1968 The repeal of the whole Act No. 88 of 1970 Drugs Control Amendment Act, 1970 The repeal of the whole Act No. 95 of l 971 Drugs Laws Amendment Act, 1971 The repeal of the whole Act No. 65 of 1974 Drugs Control Amendment Act, 1974 The repeal of the whole Act No. 19 of 1976 Medicines and Related Substances Control Amendment Act, 1976 The repeal of the whole Act No. 36 of 1977 Health Laws Amendment Act, 1977 The repeal of the whole Act No. 19 of 2000 Medicines and Related Substances Control Amendment Act, 2000 The repeal of the whole
