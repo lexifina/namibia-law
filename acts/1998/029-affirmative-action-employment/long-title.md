@@ -1,0 +1,2 @@
+# Long title
+To achieve equal opportunity in employment in accordance with Article 10 and Article 23 of the Namibian Constitution; to provide for the establishment of the Employment Equity Commission; to redress through appropriate affirmative action plans the conditions of disadvantage in employment experienced by persons in designated groups arising from past discriminatory laws and practices; to institute procedures to contribute towards the elimination of discrimination in employment; and to provide for matters incidental thereto.
