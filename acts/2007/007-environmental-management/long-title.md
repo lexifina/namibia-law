@@ -1,0 +1,2 @@
+# Long title
+To promote the sustainable management of the environment and the use of natural resources by establishing principles for decision making on matters affecting the environment; to establish the Sustainable Development Advisory Council; to provide for the appointment of the Environmental Commissioner and environmental officers; to provide for a process of assessment and control of activities which may have significant effects on the environment; and to provide for incidental matters.
