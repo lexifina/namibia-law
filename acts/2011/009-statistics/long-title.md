@@ -1,0 +1,2 @@
+# Long title
+To provide for the development of the National Statistics System and provide for its components and objectives; to establish the Namibia Statistics Agency and the Board of the Namibia Statistics Agency and provide for their powers and functions; to establish the National Spatial Data Infrastructure and provide for its objectives, to establish the Committee for Spatial Data and provide for its functions; and to provide for incidental matters.
