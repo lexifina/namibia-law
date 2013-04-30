@@ -1,0 +1,3 @@
+# Schedule
+LAWS REPEALED (Section 37)
+No. and year of law Title of law Extent of repeal Act No. 13 0f 1956 Animal Diseases and Parasites Act, 1956 The whole Act No. 18 of 1967 Animal Diseases and Parasites Amendment Act, 1967 The whole Act No. 70 of 1968 General Law Amendment Act, 1968 Section 42 Act No. 51 of 1969 Animal Diseases and Parasites Amendment Act, 1969 The whole Act No. 46 of 1970 Animal Diseases and Parasites Amendment Act, 1970 The whole Act No. 9 of 1973 Animal and Diseases Amendment Act, 1973 The whole Act No. 3 of 1996 Animal and Diseases Amendment Act, 1973 The whole Act No. 10 of 2005 Animal and Diseases Amendment Act, 2005 The whole
