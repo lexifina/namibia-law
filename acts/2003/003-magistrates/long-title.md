@@ -1,0 +1,2 @@
+# Long title
+To provide for the establishment, objects, functions and constitution of a Magistrates Commission; to provide for the establishment of a magistracy outside the Public Service; to further regulate the appointment, qualifications, remuneration and other conditions of service of, and retirement and vacation of office by, magistrates; to provide that certain conditions of service of magistrates may be prescribed by regulation; and to provide for matters in connection therewith.
