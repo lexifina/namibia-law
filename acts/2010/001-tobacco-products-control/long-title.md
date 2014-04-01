@@ -1,0 +1,2 @@
+# Long title
+To establish a Tobacco Products Control Committee to advise the Minister on matters relating to the use of tobacco products; to provide for the constitution, powers, duties and functions of the Committee; to provide for the reduction of demand for and supply of tobacco products; to provide for protection from exposure to tobacco smoke; to provide for the establishment of the Tobacco Products Control Fund; to provide for matters relating to the enforcement of the Act; and to provide for matters incidental thereto.
