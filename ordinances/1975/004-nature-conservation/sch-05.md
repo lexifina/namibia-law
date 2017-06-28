@@ -1,0 +1,10 @@
+# Schedule 4
+PROTECTED GAME
+(i) Animals
+[Schedule 4(i) is amended by Government Notice 117 of 1976, Government Notice 75 of 1987, Government Notice 90 of 1988 and Government Notice 131 of 1996. The Gazettes do not italicise the Latin names in most cases.]
+Aardwolf (Proteles cristatus) Bat-eared Fox (Otocyon megalotis) Roan Antelope (Hippotragus equinus) Tsesseby (Damaliscus lunatus) Dikdik (Madoqua kirki damarensis) Blue Wildebeest (Connochaetes taurinus) Bushbuck (Tragelaphus scriptus) Duiker (Sylvicapra grimmia) Antbear (Orycteropus afer) Clawless Otter (Aonyx capensis) Scaly Anteater (Manis temmincki) Cheetah (Acinonyx jubatus) Spotted-necked Otter (Lutra maculicollis) Hedgehog (Erinaceus frontalis) Monitor (Veranus niloticus; V. albigularis) Leopard (Panthera pardus) Pythons (Python sebae, Python anchietae) Bush Baby (Galago senegalensis) Oribi (Ourebia ourebi) Honey Badger (Mellivora capensis) Reedbuck (Redunca arundinum)
+Red Hartebeest (Alcelaphus buselaphus) Silver Jackal (Vulpes chama) Tortoises (Testudinidae) Steenbok (Rhaphicerus campestris) Sable Antelope (Hippotragus niger) Waterbuck (Kobus ellipsiprymnus) Sitatunga (Tragelaphus spekei) Lechwe (Kobus leche) Crocodile (Crocodylus niloticus) Puku (Kobus vardoni) Sharp’s grysbok (Rhaphicerus sharpei) Eland (Taurotragus oryx) [applicable to the whole of Namibia] Cape hunting dog (Lycaon pictus) [applicable to the whole of Namibia] Lion (Panthera Leo) [applicable to the whole of Namibia]
+[Government Notice 18 of 2016 (GG 5936) states that it is amending Schedule 3. However, it states that it is adding “African Wild Dog (Lycaon)” to the list of animals in subparagraph (i). There is no subparagrpah (i) in Schedule 3, raising a question as to whether this amendment was perhaps intended to apply to subparagraph (i) of Schedule 4.]
+(ii) Birds
+All species of birds except the huntable game birds mentioned in Schedule 6 and the following birds:
+Weavers (All Ploceus spp.) Sparrows (All Passet spp.) Mousebirds (Colius colius; Urocolius indicus) Redheaded Quelea (Quelea quelea) Bulbul (Pycnonotus nigricans; P. barbatus) Pied Crow (Corvus albus).
