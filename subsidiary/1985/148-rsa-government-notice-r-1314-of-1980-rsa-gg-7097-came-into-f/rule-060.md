@@ -1,0 +1,16 @@
+# 60. Non-Compliance with Rules, Including Time Limits and Errors
+(1) Except where otherwise provided in these rules, failure to comply with these rules or with any request made in pursuance thereof shall not be ground for the giving of judgment against the party in default.
+(2) Where any provision of these rules or any request made in pursuance of any such provision has not been fully complied with the court may on application order compliance therewith within a stated time.
+(3) Where any order so made is not fully complied with within the time so stated, the court may on application forthwith give judgment in the action against the party so in default or may adjourn the application and grant an extension of time for compliance with the order on such terms as to costs and otherwise as may be just.
+(4) The court may on either such application order such stay of proceedings as may be necessary.
+(5) Subject to the provisions of rule 17(1)(b), any time limit prescribed by these rules, except the period prescribed in rule 51(3) and (6), may at any time, whether before or after the expiry of the period limited, be extended -
+(a) by the written consent of the opposite party: and
+(b) if such consent is refused, then by the court on application and on such terms as to costs and otherwise as may be just.
+(6) Where there has been short service without leave, of any notice of set-down or notice of any application or of process of the court the court may, instead of dismissing such notice or process, adjourn the proceedings for a period equivalent, at the least, to the period of proper notice upon such terms as to costs as may be just. If the proceedings be adjourned in the absence of the party who received short service, due notice of the adjournment must be given to such party by the party responsible for the short service.
+(7) No process or notice shall be invalid by reason of any obvious error in spelling or in figures or of date.
+(8) If any party has in fact been misled by any such error in any process or notice served upon him, the court may on application grant him such relief as may be just and may for that purpose set aside the process or notice and rescind any default judgment given thereon.
+(9) (a) A party to a cause in which an irregular or improper step or proceeding has been taken by any other party may, within 7 days after becoming aware of the irregularity or impropriety, apply to the court to set aside the step or proceeding, but a party who has taken any further steps in the cause with knowledge of the irregularity or impropriety is not entitled to make such application.
+(b) Application in terms of paragraph (a) shall be on notice to all parties specifying particulars of the irregularity or impropriety alleged.
+(c) If at the hearing of such application the court is of the opinion that the step or proceeding is irregular or improper, it may set aside the step or proceeding in whole or in part, either as against all the parties or as against some of them, and grant leave to amend or make such order as it considers fit.
+(d) Until a party has complied with any order of court made against him or her in terms of this rule, he or she may not take any further step in the cause, save to apply for an extension of time within which to comply with such order.
+[Subrule (9) is inserted by GN 200/2007.]

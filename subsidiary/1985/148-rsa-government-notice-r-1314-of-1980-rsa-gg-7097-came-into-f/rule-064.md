@@ -1,0 +1,7 @@
+# 64. Procedure for Securing the Attendance of Witnesses in Criminal Cases
+(1) The process for securing the attendance of any person before the court to give evidence in any criminal case or to produce any books, papers or documents, shall be by subpoena prepared by the party desiring the attendance of that person and issued by the clerk of the court.
+(2) The original subpoena and so many copies thereof as there are witnesses to be subpoenaed, shall be delivered to the messenger or other person authorised to serve subpoenas in the area where the witness is residing or to the person referred to in section 15(2) or (3) of the Act, as the case may be.
+(3) A copy of the subpoena shall be served upon the witness personally or at his residence or place of business or employment by delivering it to some person thereat who is apparently not less than 16 years of age and apparently residing or employed thereat.
+(4) If the person to be served with a subpoena keeps his residence or place of business closed and thus prevents the service of the subpoena, it shall be sufficient service to affix a copy thereof to the outer or principal door of such residence or place of business.
+(5) The person serving the subpoena shall, if required by the person upon whom it is served, exhibit to him the original.
+(6) The person serving the subpoena shall make a return of service by endorsing on the original or on a document attached thereto the manner in which the subpoena was served. The original shall be returned to the clerk of the court out of whose office it was issued.

@@ -1,0 +1,4 @@
+# 32. Non-appearance of a Party-Withdrawal and Dismissal
+(1) If a plaintiff or applicant does not appear at the time appointed for the trial of the action or the hearing of the application, the action or application may be dismissed with costs.
+(2) If a defendant or respondent does not so appear, a judgment (not exceeding the relief claimed) may be given against him with costs.
+(3) The withdrawal or dismissal of an action or a decree of absolution from the instance shall not be a defence to any subsequent action, but if a subsequent action is brought for the same or substantially the same cause of action before payment of the costs awarded on such withdrawal. dismissal or decree of absolution, the court may on application, if it thinks fit and if the said costs have been taxed and payment thereof has been demanded, order a stay of such subsequent action until such costs shall be paid and that the plaintiff shall pay the costs of such application.

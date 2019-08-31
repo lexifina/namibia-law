@@ -1,0 +1,6 @@
+# Long title
+TABLE OF CONTENTS
+[The Government Notice that initially published these rules, RSA GN R.1108/1968, includes a comparative table of the numbers of the 1968 rules and the corresponding numbers of the 1945 rules which they replaced. That comparative table, which is amended by RSA GN R.2222/1978, has been omitted here, in light of the lengthy period since the current rules were enacted.]
+Rule No.
+1. General 2. Definitions 3-4. General Duties of the Clerk of the Court in Civil Matters 4bis. Written Request as First Document in Action [Rule 4bis is inserted by RSA GN R.2222/1978.]
+4ter. Contents of Letter of Demand [Rule 4ter is inserted by RSA GN R.2222/1978.] 5. Summons Commencing Action 6. Endorsement of Summons 7. Amendment of Summons 8. Messenger of the Court 9. Service of Process, Notices and Other Documents 10. Delay in the Prosecution of an Action 11. Judgment by Consent 12. Judgment by Default 13. Appearance to defend and withdrawal of legal practitioner of record [The heading of Rule 13 is substituted by GN 200/2007.] 14. Summary Jugdment [The word “Judgment” is misspelt in the Government Gazette, as reproduced above.] 15-16. Further Particulars 17. Exceptions and Applications to Strike out 18. Payment into Court 19. Plea 20. Claims in Reconvention 21. Reply 22. Set-down of Trial

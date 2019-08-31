@@ -1,0 +1,17 @@
+# 27. Withdrawal, Dismissal and Settlement
+(1) Where the summons has not been served or the period limited for entry of appearance to defend has expired and no such appearance has been entered, the plaintiff may withdraw the summons by notice to the clerk of the court.
+(2) Save as provided by subrule (1), a plaintiff or applicant desiring to withdraw an action or application against all or any of the parties thereto shall deliver notice of withdrawal.
+(3) Any party served with notice of withdrawal may within 14 days thereafter apply to the court for an order that the party so withdrawing shall pay the applicant’s costs of the action or application withdrawn, together with the costs incurred in so applying: Provided that where the plaintiff in the notice of withdrawal embodies a consent to pay the costs, such consent shall have the force of an order of court and the clerk of the court shall tax the costs on the request of the defendant.
+[Subrule (3) is amended by RSA GN R.689/1976.]
+(4) Any party may by delivery of notice abandon any specified claim, exception or defence pleaded by him and such notice shall be taken into consideration in taxing costs.
+(5) A defendant may, if the plaintiff has not within 14 days after the pleadings have been closed given notice of trial either for a day not more than 21 days distant or for the first day obtainable from the clerk of the court, apply to the court to dismiss the action and the court may on such application either dismiss the action with costs or make such other order in regard thereto and as to the costs of the application as may be just.
+(6) Application may be made to the court by any party at any time after entry of appearance and before judgment to record the terms of any settlement of an action without entry of judgment agreed to by the parties. If the terms of settlement so provide, the court may make such settlement an order of court.
+(7) Such application shall be on notice, except when the application is made in court during the hearing of any proceeding in the action at which the other party is represented or when a written waiver (which may be included in the statement of the terms of settlement) by such other party of notice of the application is produced to the court.
+(8) At the hearing of the application the applicant shall lodge with the court a statement of the terms of settlement signed by all parties to the action and, if no objection thereto be made by any other party, the court shall note that the action has been settled on the terms set out in the statement and thereupon all further proceedings in the action shall, save as hereinafter provided, be stayed.
+(9) When the terms of settlement provide for the future fulfilment by any party of stated conditions and such conditions have not been complied with by the party concerned, the other party may at any time within 12 months after the firstmentioned party has so failed to comply, apply for the entry of judgment in terms of the settlement. Such application shall be on notice to the party alleged to be in default, setting forth particulars of the breach by the respondent of the terms of settlement.
+[Subrule (9) is substituted by RSA GN R.947/1972.]
+(10) After hearing the parties the court may -
+(a) dismiss the application;
+(b) give judgment for the applicant as specified in the terms of settlement;
+(c) set aside the settlement and give such directions for the further prosecution of the action as it may deem fit;
+(d) make such order as may be just as to the costs of the application.
