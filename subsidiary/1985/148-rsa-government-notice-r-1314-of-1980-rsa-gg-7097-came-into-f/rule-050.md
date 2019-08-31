@@ -1,0 +1,12 @@
+# 50. Appeals and Transfer of Actions to Magistrates’ Courts
+(1) Where an appeal lies to a magistrate’s court it may be noted by delivery of notice within 7 days after the date of the judgment appealed against.
+(2) The notice of appeal shall set out concisely and distinctly the grounds of appeal.
+(3) The party noting the appeal shall prosecute the same within 21 days after the noting of the appeal.
+(4) The hearing of the appeal shall be subject to the delivery by the appellant of notice of set-down for a day approved by the clerk of the court.
+(5) Such notice shall be delivered at least 7 days before the day of hearing.
+(6) At any time after delivery of notice of appeal but not later than delivery of notice of set-down the appellant shall cause to be filed with the clerk of the court the record, or a duly certified copy thereof, of the proceedings which resulted in the judgment or decision appealed against.
+(7) Subject to the provisions of any other law regulating procedure of the court on such appeals, the court may, in its discretion, grant leave to a party to adduce oral evidence at the hearing of the appeal or proceed by way of rehearing either in whole or in part.
+(8) The court may in its discretion award to either party the costs incurred in the appeal. Such costs shall be taxed on such scale of costs prescribed for actions in the court as the court may direct.
+(9) The summons or other initial document issued in a case transferred to a court in terms of rule 39(22) of the rules regulating the conduct of the proceedings of the several provincial and local divisions of the Supreme Court of South Africa shall stand as summons commencing an action in the court to which such case has been so transferred and shall, subject to any right the defendant may have to except thereto, be deemed to be a valid summons, issued in terms of the rules and any matter done or order given in the court from which such case has been transferred shall be deemed to have been done or given in the court to which such case has been so transferred and the case shall thereupon proceed from the appropriate stage following the stage at which it was terminated before such transfer.
+[The SA Supreme Court Act 59 of 1959 which established the “Supreme Court of South Africa” has been replaced by the Namibian Supreme Court Act 15 of 1990. See s. 39 of that Act on interpretations of references to the “Supreme Court of South Africa”.]
+(10) Costs incurred in the case before transfer as aforesaid shall, unless the court otherwise directs, be cost in the cause.

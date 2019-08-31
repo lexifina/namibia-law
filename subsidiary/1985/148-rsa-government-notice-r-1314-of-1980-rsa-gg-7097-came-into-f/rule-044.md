@@ -1,0 +1,19 @@
+# 44. Interpleader Claims
+(1) (a) Where any third party (hereinafter in this rule referred to as the “applicant”) has in his custody or possession property to which 2 or more persons (hereinafter in this rule referred to as the “claimants”) make adverse claims the applicant may sue out a summons in the form prescribed for that purpose in Annexure 1 to these rules calling upon the claimants to appear and state the nature and particulars of their claims and have such claims adjudicated upon.
+(b) If the property in question consists of money, the applicant shall when suing out the summons pay the amount thereof into court.
+(c) The applicant shall annex to such summons an affidavit setting out -
+(i) that he claims no interest in the subject matter in dispute other than for charges or costs;
+(ii) that he is not colluding with any of the claimants; and
+(iii) that in the case of property other than money paid into court in terms of paragraph (b), he is willing to deal with the property as the court may direct.
+(2) (a) Where any person other than the execution debtor (hereinafter in this rule referred to as the “claimant”) makes any claim to or in respect of property attached by the messenger in execution of any process of the court and the execution creditor has not admitted the claim within the period referred to in rule 39(6) or where any such claimant makes any claim to the proceeds of property so attached and sold in execution the messenger shall forthwith prepare and sue out a summons in the form prescribed for the purpose in Annexure 1 to these rules calling upon the claimant and the execution creditor to appear on the date specified in the summons to have the claim of the claimant adjudicated upon.
+(b) (i) The clerk of the court shall sign and issue such summons without the fee prescribed in item 1 of Table E being paid.
+(ii) The court shall, when giving judgment, direct by which party such fee shall be paid and thereupon such party shall pay such fee to the clerk of the court.
+(c) Any person making a claim referred to in paragraph (a) shall, not less than 7 days before the date specified in the summons, lodge with the messenger, an affidavit in triplicate, setting forth the particulars of his claim and the grounds thereof.
+(d) The messenger shall forward one copy of such affidavit to the execution creditor and one copy to the execution debtor.
+(3) If any claimant does not appear in pursuance of any summons sued out under this rule or fails to file an affidavit referred to in subrule (2)(c) before the date so referred to or within such further period as the court may allow or appears but fails or refuses to comply with any order made by the court after his appearance, the court may make an order declaring him and all persons thereafter claiming under him barred from making any claim in respect of the subject matter referred to in the summons against the applicant or the messenger.
+(4) If any claimant referred to in this rule appears in pursuance of the summons, the court may -
+(a) order him to state, orally or in writing on oath or otherwise, as the court may deem expedient, the nature and particulars of his claim;
+(b) order that the matters in issue shall be tried on a day to be appointed for that purpose and, if any such claimant is a claimant referred to in subrule (1), order which of the claimants shall be plaintiff and which defendant for the purpose of trial; or
+(c) try the matters in dispute in a summary manner.
+(5) Where the matters in issue are tried, whether summarily or otherwise, the provisions of rule 29 as to the trial of an action shall mutatis mutandis apply.
+(6) The court may, in and for the purposes of any interpleader proceedings, make such order as to any additional expenses of execution occasioned by the claim and as to payment of costs incurred by the applicant or messenger as may be just.

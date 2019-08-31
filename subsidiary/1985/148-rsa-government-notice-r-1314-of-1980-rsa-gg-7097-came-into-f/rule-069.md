@@ -1,0 +1,3 @@
+# 69. Repeal of Rules
+(a) Subject to the provisions of paragraph (b), Government Notices Nos. 814 dated 18 May 1945, 362 dated 13 February 1948, 1154 dated 11 June 1954, 1212 dated 18 June 1954, 918 dated 6 May 1955, 802 dated 13 June 1958, 2014 dated 4 December 1959, and 1313 dated 28 August 1964 are hereby repealed.
+(b) For a period of 12 months from the date upon which these rules come into operation the use of the forms contained in the First Annexure to the rules published under Government Notice No. 814 dated 18 May 1945, as amended, and repealed by paragraph (a), may, with the necessary variations as circumstances may require, be continued.
