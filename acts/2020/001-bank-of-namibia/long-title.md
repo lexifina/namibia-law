@@ -1,0 +1,2 @@
+# Long title
+To provide for a central bank of Namibia to serve as the State’s principal instrument to control money supply, currency and institutions of finance in Namibia; to provide for the functions of the central bank and to provide for its management; to regulate the issue of banknotes and coins; to provide for matters relating to banking, currencies and monetary policy; to manage foreign exchange reserves; to promote financial stability; and to provide for incidental matters.
