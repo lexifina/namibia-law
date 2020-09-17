@@ -1,0 +1,3 @@
+# Schedule 1
+STATE HEALTH SERVICES (Section 30 (2))
+1. Ambulance. 2. Blood bank. 3. Clinic. 4. Community Health centre. 5. Consulting rooms or surgery of a health practitioner. 6. Convalescent home. 7. Dental laboratory or workshop. 8. Dispensary of health-related treatment, aids and appliances. 9. First-aid station. 10. Health spa or hydro. 11. Maternity home or unattached delivery suite. 12. Medical laboratory. 13. Mobile clinic. 14. Occupational health clinic. 15. Prosthetic and Orthotic laboratory 16. Pharmacy. 17. Radiological clinic. 18. Sanatorium. 19. Unattached operating theatre. 20. Geriatric unit.
