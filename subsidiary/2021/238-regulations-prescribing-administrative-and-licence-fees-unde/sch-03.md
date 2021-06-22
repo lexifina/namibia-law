@@ -1,0 +1,5 @@
+# Annexure C
+(Regulation 5)
+Column 1 Government Gazette and Government Notice Column 2 Title of Regulations Column 3 Extent of Amendment/Repeal Government Gazette No. 7072 of 2 December 2019 Government Notice No. 506 of 2019 Regulations Prescribing Licence Categories and Licensing Procedures for Postal Service Licensees (a) The repeal of regulations 2(1) (c), 5(4), 7(5), 10(5), 11(4), 13(4) and 14; and
+(b) The amendment of regulation 9 by the substitution for paragraph (e) of the following paragraph:
+“(e) failure by a licensee to pay any fee, levy or other amount or contribution which such licensee is obligated to pay under the Act;”. Government Gazette No. 5269 of 19 August 2013 Government Notice No. 331 of 2013 Amendment of the Regulations Regarding Administrative and Licence Fees for Service Licences Repealed in total Government Gazette No. 5037 of 13 September 2012 Government Notice No. 311 of 2012 Regulations Regarding Administrative and Licence Fees for Service Licences Repealed in total
