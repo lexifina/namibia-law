@@ -1,0 +1,2 @@
+# Long title
+To regulate access to biological or genetic resources and associated traditional knowledge, and innovation, practices and technologies associated with biological and genetic resources and traditional knowledge; to protect the rights of the local communities over biological and genetic resources and associated traditional knowledge; to provide for a fair and equitable mechanism for benefit sharing; to establish the necessary administrative structures and processes for the implementation and enforcement of such principles; and to provide for incidental matters.
