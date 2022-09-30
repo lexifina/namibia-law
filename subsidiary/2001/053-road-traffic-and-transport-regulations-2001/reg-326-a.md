@@ -1,0 +1,3 @@
+# 326A. Speed measuring instrument
+When ascertaining the speed at which a motor vehicle was travelling, a traffic officer shall ascertain such speed by using an instrument that complies with the Namibian set Standard (NAMS/SANS 1795): Road Traffic Enforcement Systems: (Part 0, 1, 3, 4, & 5) which Standard in terms of section 94 of the Act, is available for free inspection during office hours at the Deputy Permanent Secretary of Transport, 6719 Bell Street, Snyman Circle. 7th Floor, Room 706 or 728 or at the Namibian Standards Institution, Channel Life Tower, M2, Post Street Mall, Windhoek.
+[regulation 326A inserted by GN 156/2015 and substituted by GN 130/2018]
