@@ -1,0 +1,2 @@
+# 13. Procedure where court exercises review jurisdiction in terms of section 16 of Act
+Whenever it comes to the notice of the Chief Justice or any judge that an irregularity has occurred in any case contemplated in section 16 of the Act, and he or she decides to invoke the review jurisdiction of the court in terms of that section, the registrar must inform the parties affected and the court or tribunal or authority referred to in section 16 of the Act of that decision and in that event, rule 12(5)(b) and (6) applies with necessary changes required by the context.
