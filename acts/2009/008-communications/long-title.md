@@ -1,0 +1,2 @@
+# Long title
+To provide for the regulation of telecommunications services and networks, broadcasting, postal services and the use and allocation of radio spectrum; for that purpose the establishment of an independent Communications Regulatory Authority of Namibia; to make provision for its powers and functions; the granting of special rights to telecommunications licensees; the creation of an Association to manage the .na internet domain name space and for matters connected therewith.
