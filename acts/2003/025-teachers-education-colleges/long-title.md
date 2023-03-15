@@ -1,0 +1,2 @@
+# Long title
+To regulate the education and training of teachers; to provide for the establishment, functions and composition of the Advisory Council on Teachers’ Education and Training; to provide for the establishment, closure and governance of teachers’ education colleges; to provide for the establishment and administration of Teachers’ Education and Training Funds; to provide for the appointment of committees to investigate and monitor teachers’ education colleges; and to provide for matters incidental thereto.
