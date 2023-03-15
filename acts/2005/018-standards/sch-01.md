@@ -1,0 +1,3 @@
+# Schedule
+Laws repealed (Section 35(1))
+No. and year of law Short title Extent of repeal Act No. 33 of 1962 Standards Act, 1962 The repeal of the whole Act No. 72 of 1964 Standards Amendment Act, 1964 The repeal of the whole Act No. 10 of 1967 Standards Amendment Act, 1967 The repeal of the whole Act No. 61 of 1968 Standards Amendment Act, 1968 The repeal of the whole Act No. 77 of 1970 Standards Amendment Act, 1970 The repeal of the whole Act No. 57 of 1975 General Law Amendment Act, 1975 The repeal of section 27 Act No. 59 of 1976 Standards Amendment Act, 1976 The repeal of the whole Act No. 100 of 1977 Standards Amendment Act, 1977 The repeal of the whole
