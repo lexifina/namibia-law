@@ -1,0 +1,2 @@
+# Long title
+To provide for the promotion, regulation and maintenance of standardisation relating to the quality of commodities; to establish the Namibian Standards Institution for the purpose of acting as the authority responsible for the determining of Namibian standards; to determine the functions of the Namibian Standards Institution; to establish and constitute the Namibian Standards Council for the purpose of managing and controlling the affairs of the Namibian Standards Institution; and to provide for matters incidental thereto.
