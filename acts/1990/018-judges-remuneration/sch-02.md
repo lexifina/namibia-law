@@ -1,0 +1,4 @@
+# Second Schedule
+(Section 2(1))
+[This Schedule was inserted by Act 24 of 1994 and, under the authority of section 3 of the Act, amended by Proc. 2 of 1999, and substituted by Proc. 14 of 2003, Proc. 11 of 2007, Proc. 10 of 2012, Proc. 6 of 2014, Proc. 5 of 2014, Proc. 45 of 2015, Proc. 10 of 2018 and Proc. 20 of 2023.]
+Designation of Office Salary per annum Chief Justice 1 962 065.60 Deputy Chief Justice 1 892 216.90 Supreme Court Judge 1 772 030.40 Supreme Court Acting Judge Salary equal to that of a Supreme Court Judge proportionate to the period during which he or she acts as Acting Judge Supreme Court ad hoc Judge Salary equal to that of a Supreme Court Judge proportionate to the period during which he or she acts as ad hoc Judge Deputy Judge-President 1 557 739.40 High Court Judge 1 435 931.40 High Court Acting Judge Salary equal to that of a High Court Judge proportionate to the period during which he or she acts as Acting Judge
