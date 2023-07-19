@@ -1,0 +1,6 @@
+# 14A. Sharing of information with foreign authorities
+(1) The Inspector-General or a member authorised by the Inspector-General may, with the approval of the Minister, share information obtained during an investigation of money laundering and its associated predicate offence, the funding of terrorism or proliferation activity or any other offence of interest with a foreign law enforcement agency, on such terms as the Inspector-General may deem appropriate.
+(2) The Inspector-General or a member authorised by the Inspector-General may, with the approval of the Minister, co-ordinate with a domestic competent authority regarding the sharing of information in possession of the Force with a foreign non-law enforcement agency, on such terms as the Inspector-General may deem appropriate.
+(3) A request for the sharing of information relating to money laundering and its associated predicate offence, the funding of terrorism or proliferation activity or any other offence of interest from the Force shall be addressed to the Inspector General.
+[The word “Inspector-General” appears without a hyphen in subsection (3) in the Government Gazette, as reproduced above.]
+[section 14A inserted by Act 3 of 2023]
