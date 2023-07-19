@@ -1,0 +1,6 @@
+# Schedule 2
+[Schedule re-numbered by Act 3 of 1999]
+REPEAL OR AMENDMENT OF LAWS (Section 45(1))
+No. and year of law Short title Extent of repeal or amendment Act 19 of 1939 Police (South West Africa) Act, 1939 The repeal of so much as is unrepealed. Act 26 of 1956 Explosives Act, 1956 The amendment of section 1 by the substitution for the definition of “Minister” of the following definition:
+“ ‘Minister’ means the Minister of Home Affairs;”. Act 7 of 1958 Police Act, 1958 The repeal of the whole. Act 75 of 1969 Arms and Ammunition Act, 1969 The amendment of section 1 by the substitution for the definition of “Minister” of the following definition:
+“ ‘Minister’ means the Minister of Home Affairs;”. Proclamation AG. 9 of 1981 Police Amendment Proclamation, 1981 The repeal of the whole. Proclamation AG. 21 of 1983 Police Amendment Proclamation, 1983 The repeal of the whole. Act 16 of 1987 Second Police Amendment Act, 1987 The repeal of the whole. Act 20 of 1987 Police Amendment Act, 1987 The repeal of the whole. Proclamation AG. 25 of 1989 Second Law Amendment (Abolition of Discriminatory or Restrictive Laws for purposes of Free and Fair Election) Proclamation, 1989 The amendment of the Annexure by the deletion of the entries relating to the Police Act, 1958.
