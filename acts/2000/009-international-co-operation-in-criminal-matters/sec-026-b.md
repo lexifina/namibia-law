@@ -1,0 +1,11 @@
+# 26B. Registration of foreign preservation or forfeiture orders
+(1) When the Executive Director receives a request from a foreign State for assistance in enforcing a foreign preservation or forfeiture order in Namibia, he or she shall, if satisfied that such order is final and no longer subject to review or appeal, lodge a certified copy of such order with the registrar of the High Court.
+(2) When a certified copy of a foreign preservation or forfeiture order is lodged with the registrar of the High Court in terms of subsection (1), that registrar shall register such order in respect of the instrumentality of an offence, intended instrumentality of an offence, proceeds of unlawful activities or unexplained assets, specified therein.
+(3) Upon registering a foreign preservation or forfeiture, the registrar of the High Court shall forthwith issue a notice in writing, addressed to the person against whom such order has been made, informing such person -
+(a) that such order has been registered at the High Court; and
+(b) that such person may, within the prescribed period and in terms of the rules of court, apply to the High Court for the setting aside of the registration of such order.
+(4) (a) Where the person against whom a foreign preservation or forfeiture order has been made is present in Namibia, the notice contemplated in subsection (3) shall be served on such person in the prescribed manner.
+(b) Where the person against whom a foreign preservation or forfeiture order has been made is not present in Namibia -
+(i) the notice contemplated in subsection (3) shall, in the prescribed manner, be served on any other person who has effective control over the relevant instrumentality of an offence, intended instrumentality of an offence, proceeds of unlawful activities or unexplained assets, in Namibia; or
+(ii) where no other person has effective control over such instrumentality of an offence, intended instrumentality of an offence, proceeds of unlawful activities or unexplained assets, or the person having such control cannot be identified, the first-mentioned person shall, in the prescribed manner, be informed of the registration of the foreign preservation or forfeiture order.
+[Section 26B is inserted by Act 12 of 2023.]
