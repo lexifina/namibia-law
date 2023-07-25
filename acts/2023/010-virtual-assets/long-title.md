@@ -1,0 +1,2 @@
+# Long title
+To provide for the licensing and regulation of virtual asset service providers; to designate a Regulatory Authority to regulate and supervise virtual asset service providers and related activities, for purposes of ensuring consumer protection, preventing market abuse and preventing or mitigating the risk of money laundering and financing of terrorism and proliferation activities posed by virtual assets markets; and to provide for incidental matters.
