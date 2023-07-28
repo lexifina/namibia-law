@@ -1,0 +1,10 @@
+# 86A. Seizure of tainted property without a warrant
+(1) Where there are reasonable grounds for believing that there is tainted property on any site, premises, building, vehicle, vessel, train, aircraft, an authorised member of the police or an authorised officer of the Anti-Corruption Commission may, without warrant, enter and search any such site, premises, building, vehicle, vessel, train or aircraft if the delay in obtaining a warrant will defeat the object of the search, provided that -
+(a) the person in charge of such site, premises, building, vehicle, vessel, train or aircraft is informed of the object of the search; and
+(b) such authorised member of the police or an authorised officer of the Anti-Corruption Commission may seize anything found upon or at or in such site, premises, building, vehicle, vessel, train or aircraft which he or she believes, on reasonable grounds to be tainted.
+(2) The authorised member of the police or authorised officer of the Anti-Corruption Commission referred to in subsection (1) may use -
+(a) assistants as may be reasonable in the circumstances for the purpose of the entry, search and seizure of property that he or she believes on reasonable grounds to be tainted property; and
+(b) force as is reasonable in the circumstances for the purpose of effecting entry and for breaking open anything in or on the place or thing to be searched.
+(3) A person called on to assist the authorised member of the police or an authorised officer of the Anti-Corruption Commission, as referred to in subsection (2)(a), to carry out the search and seizure contemplated in subsection (1) has the power described in subsection (2)(b).
+(4) In so far as this section provides for a limitation on the fundamental rights contemplated in Sub-Article (1) of Article 13 of the Namibian Constitution, in that it authorises interference with the privacy of a person’s home, correspondence or communication, that limitation is enacted on the authority of that Article.
+[Section 86A is inserted by Act 9 of 2023.]
