@@ -1,0 +1,2 @@
+# Long title
+To regulate the control and administration of trusts; regulate trustees and trust practitioners providing services relating to trusts; specify powers and functions of trustees in respect of trusts; to specify powers and functions of Master in respect of trusts; specify powers and functions of court in respect of trusts; to require Master and trustees to keep beneficial ownership registers and other registers relating to trusts; and to provide for incidental matters.
