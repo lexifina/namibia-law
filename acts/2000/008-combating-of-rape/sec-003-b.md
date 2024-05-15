@@ -1,0 +1,3 @@
+# 3B. Sentences not to run concurrently with other sentence
+A sentence of imprisonment imposed in respect of a conviction for an offence under section 2 or referred to in section 3A shall, notwithstanding anything to the contrary contained in any other law, not run concurrently with any other sentences of imprisonment imposed on the convicted person in respect of such offence or with any part of such sentences, unless the presiding officer finds that the cumulative effect of the sentences running consecutively would be so harsh and unreasonable as to constitute cruel, inhuman or degrading punishment.
+[Section 3B is inserted by Act 4 of 2022.]
