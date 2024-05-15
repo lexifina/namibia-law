@@ -1,0 +1,3 @@
+# 3A. Minimum sentences also applicable to common law rape, attempt, conspiracy and incitement
+The minimum penalties which shall be imposed upon any conviction of rape under section 3 shall also be imposed upon any conviction of the common law crime of rape or of attempt, conspiracy or incitement to commit rape, (whether under this Act or under the common law) and the provisions of section 3 apply with the necessary changes and for the purposes of section 3, a previous conviction for attempt, conspiracy or incitement to commit rape (whether under this Act or under the common law) shall be deemed to be a previous conviction of rape.
+[Section 3A is inserted by Act 4 of 2022.]
