@@ -1,0 +1,10 @@
+# 15A. Emergency protection orders
+(1) A person who requires a protection order and who for any reason is unable to make an application to the nearest court which has jurisdiction to grant an interim protection order may file an affidavit at the nearest police station stating the facts on which the seeking of protection is based, the name of the perpetrator and the name or names of the person or persons seeking protection.
+(2) On receipt of the affidavit contemplated in subsection (1) the station commander must contact, either telephonically, by electronic mail or by fax, a magistrate who has jurisdiction in the area where the person requiring protection resides for purposes of obtaining an emergency protection order.
+(3) The magistrate contemplated in subsection (2) having considered the provisions of section 7 may, on being made aware of the facts on which the seeking of protection is based and if satisfied that protection from domestic violence is warranted, issue an emergency protection order, either telephonically, by electronic mail or by fax, indicating the steps to be taken by the station commander and the nature of the protection granted.
+(4) In the event that the emergency protection order is granted telephonically, the station commander must record the wording of such order in writing, a copy of which must be remitted, by fax or electronic mail, to the magistrate issuing the order.
+(5) An emergency protection order as contemplated in this section remains in force until such time as application is made for a temporary protection order in terms of section 8 but no longer than seven days from the date on which it was issued.
+(6) The station commander must cause the emergency protection order to be served on the person cited in such order without delay and the police officer who serves the order must explain to such person, in a language which he or she understands -
+(a) the purpose, terms, duration and effect of such order; and
+(b) the consequences that may follow if the person concerned fails to comply with the terms of the order, including the provisions of section 16(1).
+[Section 15A is inserted by Act 6 of 2022.]
