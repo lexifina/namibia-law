@@ -1,0 +1,3 @@
+# Schedule 2
+Laws Repealed (section 45)
+No. and year of law Short title Extent of repeal Act No. 18 of 1936 Development Trust and Land Act, 1936 The whole Act No. 17 of 1939 Development Trust and Land Amendment Act, 1939 The whole Act No. 18 of 1954 Development Trust and Land Amendment Act, 1954 The whole Act No. 56 of 1954 South West Africa Native Affairs Administration Act, 1954 The whole Act No. 73 of 1956 Development Trust and Land Amendment Act, 1956 The whole Act No. 41 of l 958 Development Trust and Land Amendment Act, 1958 The whole Act No. 110 of 1976 Development Trust and Land Amendment Act, 1976 The whole Proclamation No. AG. 19 of 1978 Administration of the South African Bantu Trust in South West Africa Proclamation, 1978 The whole
