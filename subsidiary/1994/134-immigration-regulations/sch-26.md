@@ -1,0 +1,16 @@
+# Annexure Ac
+REPUBLIC OF NAMIBIA MINISTRY OF HOME AFFAIRS DEPARTMENT OF CIVIC AFFAIRS IMMIGRATION CONTROL ACT, 1993
+REMOVAL WARRANT [Section 49(1)/Regulation 27(2)]
+TO: THE INSPECTOR-GENERAL
+THE NAMIBIAN POLICE THE CHIEF OF
+IMMIGRATION Whereas the Security Commission established under Article 114 of the Namibian Constitution has under the provisions of section 49(1) of the Immigration Control Act, 1993 (Act 6 of 1993) recommended that the following person:
+SURNAME: .................................................................................................
+FIRST NAMES (in full):..............................................................................
+DATE OF BIRTH: ......................................................................................
+be removed from Namibia;
+Now therefore you are hereby authorized to take the said person into custody and to remove him or her from Namibia by delivering him or her at the following address or place: ...............................................................; And, pending the removal of such person from Namibia, to detain such person at ...................................................................................................... ...................................................................................................................... For which this shall be your warrant.
+DATE OF ISSUE: ........................................................................................
+PLACE OF ISSUE: ......................................................................................
+--------------------------------------------
+MINISTER OF HOME AFFAIRS
+DATE STAMP
