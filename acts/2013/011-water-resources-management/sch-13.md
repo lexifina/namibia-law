@@ -1,0 +1,8 @@
+# Annexure 13
+(Section 102(2) and Regulations 124 and 125)
+AQUATIC PLANT SPECIES DECLARED TO BE PROHIBITED ALIEN INVASIVE SPECIES
+The following aquatic plant species, including any portion or the seed thereof, are considered to be alien invasive species in terms of the Water Resource Management Act, 2013, and their importation, transport and spread in the Namibian waters are prohibited.
+Table 1: List of invasive aquatic plant species prohibited for introduction in the Namibian waters
+NO FAMILY/SPECIES COMMON NAME STATUS 1 Salviniaceae/Salvinia molesta Kariba weed PROHIBITED 2 Azollaceae/Azolla filiculoides Red water fern PROHIBITED 3 Araceae/Pistia stratiotes Water Lettuce or Nile cabbage PROHIBITED 4 Haloragaceae/Myriophyllum aquaticum Parrot’s feather PROHIBITED 5 Haloragaceae/Myriophyllum spicatum Spiked water milfoil PROHIBITED 6 Hydrocharitaceae/Egeria densa Dense water weed PROHIBITED 7 Hydrocharitaceae/Elodea Canadensis Canadian water weed PROHIBITED 8 Poaceae/Arundo donax Giant or Spanish reed PROHIBITED 9 Pontederiaceae/Pontederia cordata Pickerel weed PROHIBITED 10 Pontederiaceae/Eichhornia crassipes Water hyacinth PROHIBITED
+Table 2: List of invasive aquatic plant species that are already widespread
+NO FAMILY/SPECIES COMMON NAME STATUS 1 Argemone ochroleuca Flowered Mexican poppy PROHIBITED. Displaces other species in disturbed areas near and in watercourses 2 Datura spp. Thorn Apple PROHIBITED. Same as above 3 Nicotianna glauca Wild tobacco PROHIBITED. Invasive weed in ephemeral rivers 4 Prosopis spp. Mesquite PROHIBITED. Invasive tree in ephemeral rivers with major impact on alluvial aquifer
