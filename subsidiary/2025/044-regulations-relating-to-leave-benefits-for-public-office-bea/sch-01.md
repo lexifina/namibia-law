@@ -1,0 +1,3 @@
+# Annexure
+DESIGNATED PUBLIC OFFICE-BEARERS (REGULATION 2)
+GRADE DESIGNATION POB 01 Prime Minister POB 02 Deputy Prime Minister POB 02 Speaker: National Assembly POB 02 Chairperson: National Council POB 03 Ministers POB 03 Director - General NCIS POB 03 Director-General: National Planning Commission POB 03 Attorney-General POB 03 Auditor-General POB 05 Deputy Speaker: National Assembly POB 05 Vice Chairperson: National Council POB 05 Deputy Ministers POB 05 Regional Governors POB 06 Members of Regional Councils POB 06 Members of Public Service Commission POB 05 Chairperson of the Public Service Commission POB 06 Chairperson of the Regional Council POB 03 Special Advisors: Presidential POB 05 Special Advisors: Ministerial POB 06 Special Advisors: Ministerial
