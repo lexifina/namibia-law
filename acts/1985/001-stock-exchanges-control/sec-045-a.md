@@ -1,0 +1,3 @@
+# 45A. Disclosure of information by stock exchange
+Notwithstanding the provisions of any other law a stock exchange may enter into an agreement with any other exchange or organisation of stock exchange supervisors, whether domestic or foreign, to disclose information relating to a security, a person whose securities are listed on a stock exchange, a particular transaction, a member of stock exchange, an officer or employee of such member, if such information is of importance to such exchange or organisation, and the disclosure is not against public interest.
+[Section 45A is inserted by Act 29 of 2000.]
