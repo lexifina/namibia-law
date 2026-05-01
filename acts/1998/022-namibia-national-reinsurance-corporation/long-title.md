@@ -1,0 +1,2 @@
+# Long title
+To provide for the establishment of the Namibia National Reinsurance Corporation to carry on reinsurance business in Namibia; to provide for the structure of the said Corporation; to define the objects and the powers, duties and functions of the said Corporation; to provide for a legal cession of policies and reinsurance contracts issued by registered insurers and registered reinsurers; and to provide for matters incidental thereto.
