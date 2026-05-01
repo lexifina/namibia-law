@@ -1,0 +1,3 @@
+# 104A. Preference with regard to claims under Financial Institutions and Markets Act
+Notwithstanding anything contained in sections 95 to 104, where the provisions of section 270 or section 460 of the Financial Institutions and Markets Act, 2021 (Act No. 2 of 2021) apply, any contribution referred to in subsection (11) of section 270 or any amount referred to in subsections (4) and (5) of section 460 of that Act shall be deemed to be a secured and preferent claim against the estate in priority to all other claims, except those claims secured by specific and identified moveable or immoveable property, to the extent of that property.
+[Section 104A is inserted by Act 2 of 2021.]
