@@ -1,0 +1,3 @@
+# 14A. Registrar’s powers in regard to certain advertisements, brochures or other similar documents
+Notwithstanding anything to the contrary in any law contained, the registrar may, if he is of the opinion that the terms of any advertisement, brochure or other similar document relating to a scheme and proposed to be published or being published by a manager or its authorized agent are misleading or for any other reason objectionable, direct such manager or such agent, as the case may be, not to publish or to cease the publication of the advertisement, brochure or document concerned or to effect such adjustments thereto as he may deem fit.
+[Section 14A is inserted by Act 51 of 1988.]
