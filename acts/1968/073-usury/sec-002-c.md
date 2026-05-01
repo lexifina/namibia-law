@@ -1,0 +1,3 @@
+# 2C. Maximum finance charge rates which may be charged in connection with a microlending transaction
+No microlender shall in connection with any microlending transaction stipulate for, demand or receive finance charges at a rate greater than the percentage determined, by the Registrar by notice in the Gazette, in accordance with the directions of the Minister.
+[Section 2C is inserted by Act 6 of 2018. Act 6 of 2018 states that it amends section 2 by the insertion of section 2C, but section 2C appears to be intended for insertion as an independent section since the Act already contains independent sections 2A and 2B. The comma after the word “determined” is superfluous.]
