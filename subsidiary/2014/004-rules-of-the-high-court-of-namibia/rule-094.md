@@ -1,0 +1,3 @@
+# 94. Notice to admit facts
+(1) A party may serve notice on another party on Part A of Form 21 requiring that other party to admit a fact or part of the case of the serving party specified in the notice, which notice to admit facts must be served not more than 20 days before the trial.
+(2) Where the other party makes an admission in response to the notice the admission may be used against him or her only in the proceedings in which the notice to admit is served and by the party who served the notice, except that the court may allow a party to amend or withdraw any admission made by him or her on good cause shown and on such terms as it thinks just.

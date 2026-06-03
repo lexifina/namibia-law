@@ -1,0 +1,4 @@
+# 47. Replication
+(1) After service on him or her of a plea the plaintiff must, subject to subrule (2), on the date determined in terms of rule 23 where necessary deliver a replication to the plea and such replication must describe in sufficient detail all facts supporting the replication.
+(2) No replication or subsequent pleading which would be a mere joinder of issue or bare denial of allegations in the previous pleading is necessary, and in that event, an issue is considered as joined and pleadings are considered as closed in terms of rule 51(b).
+(3) Where a replication or subsequent pleading is necessary a party may therein join issue on the allegations in the previous pleading and to such extent as he or she has not dealt specifically with the allegations in the plea or such other pleading, such joinder of issue operates as a denial of every material allegation of fact in the pleading on which issue is joined.

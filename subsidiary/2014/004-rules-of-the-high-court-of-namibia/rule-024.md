@@ -1,0 +1,3 @@
+# 24. Proposals by parties in anticipation of case management conference
+(1) On the date determined by an order of the managing judge, but not later than 30 days after close of pleadings, the parties must submit to the managing judge a case management report which they jointly prepared in respect of issues on which they agree or individually in respect of issues on which they differ, but where individual reports are submitted, those reports must show clearly the issues they agree on and those they do not.
+(2) A report referred to in subrule (1) must contain all the proposals by the parties in respect of the issues set out in rule 25 and must be submitted to the managing judge not less than four days before the date referred to in subrule (1).

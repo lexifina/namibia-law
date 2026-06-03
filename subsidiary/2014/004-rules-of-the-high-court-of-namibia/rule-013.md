@@ -1,0 +1,4 @@
+# 13. Substituted service
+(1) Where it is impossible to effect service within Namibia in terms of rule 8 or where a person desires to effect service but the address of the person to be served is unknown, the
+person desiring to effect service must make application to the court on Form 3 setting out all relevant information and in that case rule 12(2) applies with necessary modifications required by the context to that application.
+(2) A person desiring to obtain leave to effect service in Namibia by way of publication of any document, other than one whereby proceedings are instituted, may make application for such leave in terms of this rule or request such leave at any case management conference, status hearing or pre-trial conference and, in the latter case, no papers need be filed in support of the request and the court may act on such information as may be given from the bar or given in any other manner as it may require and may make any order.

@@ -1,0 +1,15 @@
+# 65. Requirements in respect of an application
+(1) Every application must be brought on notice of motion supported by affidavit as to the facts on which the applicant relies for relief and every application initiating new proceedings, not forming part of an existing cause or matter, commences with the issue of the notice of motion signed by the registrar, date stamped with the official stamp and uniquely numbered for identification purposes.
+(2) Where relief is claimed against a person or where it is necessary or proper to give a person notice of such application, the notice of motion must be addressed to both the registrar and that person, otherwise the notice must be addressed to the registrar only.
+(3) Every application must conclude with the form of order prayed and be verified on oath or by affirmation by or on behalf of the applicant.
+(4) Every application, other than one brought ex parte in terms of rule 72, must be brought on notice of motion on Form 17 and true copies of the notice and all annexures thereto must be served, either before or after the application is issued by the registrar, on every party to whom notice of the application is to be given.
+(5) In the notice referred to in subrule (4) the applicant must -
+(a) appoint an address within a flexible radius of the court at which the applicant will accept notice and service of all documents in the proceedings;
+(b) set out a day, not less than five days after service thereof on the respondent, on or before which the respondent is required to notify the applicant in writing whether the respondent intends to oppose the application, except that where the Government is the respondent, the time limit may not be less than 15 days; and
+(c) state that if no such notification is given, the application will be set down for hearing on a stated day not being less than seven days after service of the notice on the respondent.
+(6) Where the respondent does not, on or before the day mentioned for that purpose in the notice, notify the applicant of his or her intention to oppose the application the applicant must inform the registrar who must place the matter on the residual court roll.
+(7) A person who makes an application to the court in connection with the estate of a person deceased or alleged to be a prodigal or under any legal disability, mental or otherwise must, before the application is filed with the registrar -
+(a) submit the application to the master for his or her consideration and report; and
+(b) likewise submit any suggestion to the master for a report, if any person is to be proposed to the court for appointment as curator to property,
+but this subrule does not apply to an application under rule 72, except where that rule otherwise provides.
+(8) Subrule (7) does, with such modifications that may be required by the context, apply to applications for the appointment of administrators or trustees under deeds or contracts relating to trust funds or to the administration of trusts set out by a testamentary disposition.

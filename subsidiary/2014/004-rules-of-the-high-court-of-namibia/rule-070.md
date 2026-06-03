@@ -1,0 +1,6 @@
+# 70. Miscellaneous matters relating to applications
+(1) Despite rules 65 to 69, interlocutory and other applications incidental to pending proceedings may be brought on notice supported by such affidavits as the case may require and, if the application is contemplated in a case management report referred to in rule 24, it must be heard as directed by the managing judge.
+(2) Rules 40, 41, 48, 50 and 64 apply with the necessary modification required by the context to all applications.
+(3) The provisions relating to discovery apply to applications subject to such modifications required by the context or they may apply to such an extent as the court may direct.
+(4) The court may, on application made to it, order to be struck out from an affidavit any matter which is scandalous, vexatious or irrelevant, with an appropriate order as to costs, including costs on the scale as between legal practitioner and client, but the court may not grant the application unless it is satisfied that the applicant will be prejudiced in his or her case if it is not granted.
+(5) The days between 16 December and 15 January, both inclusive, are not counted in computing the time allowed for the delivery of a notice of intention to oppose, an answering affidavit or a notice as contemplated in rule 66(1)(c) or a replying affidavit.

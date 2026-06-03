@@ -1,0 +1,35 @@
+# 108. Conditions precedent to execution against immovable property and transfer of judgments
+(1) The registrar may not issue a writ of execution against the immovable property in execution of a judgment of the court unless -
+(a) a return has been made of any process by the sheriff or deputy-sheriff of the court which may have been issued against the movable property of the execution debtor from which it appears that that execution debtor has insufficient movable property to satisfy the writ; and
+(b) the immovable property has on application made to the court by the execution creditor, been, subject to subrule (3), declared to be executable.
+(2) The person making application for a writ does not need to comply with subrule (1)(a) relating to the requirement to submit a return of service that the debtor has insufficient movable property to satisfy the judgment debt if the requirements of paragraph (a) and (b) of subsection (2) of section 35A of the Act are met.
+(3) If the immovable property against which an order authorising execution is sought is used by the execution debtor or by any other person as a primary home, the court may not declare that property to be executable unless the execution creditor -
+(a) gives notice on Form 24 to the execution debtor and any other person who uses the property as a primary home that application will be made to the court for an order declaring the property executable and -
+(i) calling upon him or her to provide reasons to the court why such an order should not be granted;
+(ii) making full disclosure of any circumstances and facts as may be relevant to assist the court in conducting the inquiry, his or her financial circumstances and any other viable means by which the judgment debt could reasonably be satisfied apart from execution; and
+(iii) the circumstances under which the debt arose, and the payment history of the judgment debtor; and
+(b) files an application to declare the property executable and calling upon the execution debtor and any other person who uses the property as a primary home to file, not less than 20 days before the date of hearing indicated in the application, an answering affidavit.
+(4) The application to declare the property executable must be accompanied by a certified copy of the title deed of the property sought to be declared executable.
+(5) The deputy-sheriff must serve Form 24 and the application referred to in subrule (4) simultaneously which service must be personal service on the execution debtor and any other person who uses the property as a primary home and the deputy-sheriff must not later than three days after the date of service or attempted service, file his or her return on the electronic court file, making use of the court’s electronic filing and case management system.
+(6) On the hearing of the application contemplated in subrule (4), the court must hold an inquiry to determine whether the sale of such immovable property is the most appropriate order to satisfy the judgment debt and having due regard to the interests of the execution creditor, execution debtor and any other person using the immovable property as a primary home, inquire into and give due consideration to the personal circumstances and the surrounding facts supporting an alternative order as contemplated in subrule (7).
+(7) The court, after conducting the inquiry as contemplated in section 35A of the Act and rule 108A, may declare and order the property to be executable or make an alternative order as contemplated in subsection (4) of that section.
+(8) If the immoveable property to be sold in execution is the primary home of the execution debtor, or any other person, the deputy sheriff must not less than 35 days prior to the date of the sale in execution, determine the market value of the property to be sold by obtaining two different sworn valuations of the market related valuation of the property
+[Subrule (8) is substituted by GN 114/2026.]
+(9) The execution creditor must file his or her application in terms of subrule (1)(b) within 90 days from the date on which the return referred to in subrule (1)(a) has been filed by the deputy-sheriff in terms of subrule (8).
+(10) A further application may not be made in respect of the same immovable property which previously formed the subject matter of any earlier application made in terms of subrule (1)(b), unless the immovable property which previously formed the subject matter of the application is no longer the primary home of the execution debtor or if the circumstances have changed to such extent that the alternative order granted in terms of subrule (7), is no longer appropriate.
+(11) The execution debtor may, if he or she considers the preliminary market value unacceptable, at his or her own expense, obtain a sworn valuation of the property from another valuer, and serve a copy of the sworn valuation he or she obtains from the valuer on the execution creditor or his or her legal practitioner and the original on the deputy-sheriff, not less than 25 days prior to the sale in execution.
+[Subrule (11) is substituted by GN 114/2026.]
+(12) If, within the time provided for in subrule (9), a party in whose favour a judgment has been granted -
+(a) fails to submit to the registrar, for issuing, a writ as provided for in rule 104(1) or any further writ as provided for by that rule;
+(b) fails to apply to the court as provided for in subrule (1)(b);
+(c) makes an application as provided for in subrule (1)(b) and that application is dismissed by the court and no alternative relief is ordered; or
+(d) fails to comply with the provisions of subrule (11),
+the registrar must transfer such judgment to the magistrates’ court for the district in which the person against whom such judgment was granted resides, conducts business or is employed.
+(13) When transferring a matter to the magistrates’ court under subrule (12), the registrar must -
+(a) submit to the clerk of the magistrates’ court a certified copy of -
+(i) the judgment or order issued against the execution debtor;
+(ii) the duly taxed bill of costs, provided that the registrar may in the absence of the execution creditor rendering a bill of costs for purpose of taxation within 30 days from date of taxation, issue a certificate for costs in an amount equal to the allowable fee for default judgment with damages in terms of Annexure D, Section A, plus VAT; and
+(iii) the writ which accompanied the return provided for in subrule (1)(a); and
+(b) notify the execution creditor in writing that the judgment has been transferred.
+(14) On receipt by the clerk of the magistrates’ court of the documents referred to in subrule (13), the provisions of section 65M of the Magistrates’ Court Act, (Act No. 32 of 1944) do apply to the transferred judgment and the execution creditor must comply with those provisions, except that the provisions of section 65E(4) of that Act do not apply to any return issued in terms of subrule (1)(a).
+[Rule 108 is substituted by GN 208/2025. The word “do” before the word ”apply” is superfluous.]

@@ -1,0 +1,11 @@
+# 52. Amendment of pleadings
+(1) A party desiring to amend a pleading or document, other than an affidavit, filed in connection with a proceeding must give notice to all other parties to the proceeding and the managing judge of his or her intention so to amend.
+(2) A notice referred to in subrule (1) must state that unless objection in writing to the proposed amendment is made within 10 days the party giving the notice will amend the pleading or document in question accordingly.
+(3) If no objection in writing is made the party receiving the notice is considered as having agreed to the amendment.
+(4) If objection is made within the period referred to in subrule (2), which objection must clearly and concisely state the grounds on which it is founded, the party desiring to pursue the amendment must within 10 days after receipt of the objection apply to the managing judge for leave to amend.
+(5) The managing judge must set the matter down for hearing and thereafter the managing judge may make such order thereon as he or she considers suitable or proper and that order must be made within 15 days from the date of the hearing.
+(6) Whenever the court has ordered an amendment or no objection has been made within the time specified in subrule (2), the party amending must deliver the amendment within the time specified in the court’s order or within five days after the expiry of the time specified in subrule (2).
+(7) When an amendment to a pleading has been delivered in terms of this rule, the other party is, within 15 days of receipt of the amended pleading, entitled to plead to the amendment or to amend consequentially any pleading already filed by him or her.
+(8) A party giving notice of amendment is, unless the court otherwise orders, liable to pay the costs thereby occasioned to any other party.
+(9) The court may during the hearing at any stage before judgment, grant leave to amend a pleading or document on such terms as to costs or otherwise as the court considers suitable or proper.
+(10) If the amendment of a pleading affects any deadline set in a case plan order, the managing judge or the court must give appropriate directions as to new dates for the taking of such steps as remain unfinished in terms of the case plan order.

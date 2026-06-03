@@ -1,0 +1,4 @@
+# 134. Destruction of documents
+(1) In a matter which has not been adjudicated by the court or a judge and has not been withdrawn the registrar may, subject to the provisions of the Archives Act, 1987 (Act 4 of 1987), after the lapse of three years from the date of the filing of the last document therein authorise the destruction of the documents filed in his or her office relating to such matter.
+(2) Records of minutes of evidence and proceedings in criminal proceedings must be transferred to an archives depot as contemplated in section 5 of the Archives Act, 1987 (Act No. 4 of 1987), 30 years after disposal of such cases.
+(3) Any matter other than a criminal matter which has been adjudicated on by the court or a judge, must be transferred to an archives depot as contemplated in section 5 of the Archives Act, 1987 (Act No. 4 of 1987), 30 years after disposal of such case.

@@ -1,0 +1,6 @@
+# 80. Admission of legal practitioners
+(1) A person applying to be admitted and authorised to practise as a legal practitioner must, subject to rule 65, not less than 30 days before the day on which his or her application is to be heard by the court -
+(a) give written notice to the registrar of the date on which the application is to be made being a date for the holding of the residual court as published by the registrar from time to time;
+(b) deliver to the registrar both the original and a copy of every document in support of the application and an affidavit stating whether he or she has at any time been struck off the roll kept in relation to legal practitioners or suspended from practice by the court in Namibia or by a court or other authority in a foreign country; and
+(c) serve a copy of the documents and affidavit referred to in paragraph (b) on the secretary of the Law Society of Namibia.
+(2) If the applicant at any time before the hearing of the application delivers to the registrar any document or declaration other than the documents or affidavit referred to in subrule (1)(b), he or she must immediately serve copies of that document or declaration on the secretary of the Law Society of Namibia.

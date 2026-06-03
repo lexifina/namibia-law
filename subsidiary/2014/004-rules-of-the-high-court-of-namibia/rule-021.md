@@ -1,0 +1,5 @@
+# 21. Individual docket allocation to managing judges
+(1) The control and management of every case filed at the court vests in the court and not in the parties or their legal practitioners.
+(2) As soon as appearance to defend has been entered by a defendant in an action the registrar must, with the approval of the Judge-President, docket-allocate the case to a managing judge who must manage it as provided in this Part until conclusion.
+(3) If for any reason a judge is unable to manage or continue a case under this Part the registrar must, immediately on that inability being known by him or her and with the concurrence of the Judge-President, allocate the case to another judge and advise all parties in writing of such allocation and that other judge may, of his or her own initiative or on good cause shown, alter any order regarding case management given by the previous managing judge.
+(4) The registrar may not, without the leave of the managing judge, set down for hearing before another judge or in another court any proceeding related to a case docket allocated by the registrar to a managing judge.

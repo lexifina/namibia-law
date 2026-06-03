@@ -1,0 +1,3 @@
+# 69. Counter-applications
+(1) A party to an application proceeding may bring a counter-application or may join any party to the same extent as would be competent if the party wishing to bring such counterapplication or join such party were a defendant in an action and the other parties to the application were parties to such action and in which case rules 40 and 48 apply with necessary modifications required by the context.
+(2) The periods prescribed with regard to applications apply with necessary modifications required by the context to counter-applications, except that the court may, on good cause shown, postpone the hearing of a counter-application.

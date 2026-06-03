@@ -1,0 +1,6 @@
+# 48. Counterclaim
+(1) A defendant who counterclaims must simultaneously and together with his or her plea deliver a counterclaim setting out the material facts thereof in accordance with rule 45, unless the plaintiff agrees or if he or she refuses, the court allows it to be delivered at a later stage.
+(2) A counterclaim must be set out either in a separate document or in a portion of the document containing the plea and headed ‘Counterclaim’ and it is unnecessary to repeat therein the names or descriptions of the parties to the proceedings in the counterclaim.
+(3) If the defendant is entitled to take action against any other person and the plaintiff, whether jointly or severally, separately or in the alternative, he or she may with the leave of the court proceed in that action by way of a counterclaim against the plaintiff and the other persons, in a manner and on such terms as the court may direct.
+(4) A defendant who counterclaims in terms of subrules (1) or (3) must add to the title of his or her plea a further title corresponding with what would be the title of any action instituted against the parties against whom he or she counterclaims and all further pleadings in the action must, subject to rule 45(2), bear such title.
+(5) A defendant may counterclaim conditionally on the claim or defence in the event of the counterclaim failing.

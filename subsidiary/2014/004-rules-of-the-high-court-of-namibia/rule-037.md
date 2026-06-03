@@ -1,0 +1,4 @@
+# 37. Procuring evidence for trial by subpoena
+(1) A party who requires the attendance of a person to give evidence at a trial may as of right, without any prior proceeding, sue out of the office of the registrar one or more subpoenas for that purpose and each of the subpoenas must contain the names of not more than four persons.
+(2) Service of a subpoena on a person named in the subpoena must be effected by the deputy-sheriff in the manner set out in rules 8 and 11 and the process of subpoenaing witnesses must be on Form 14.
+(3) If a witness has in his or her possession or control any deed, instrument, writing or thing which the party requiring his or her attendance desires to be produced in evidence the subpoena must specify that deed, document, writing or thing and require the person subpoenaed to produce it to the court at the trial.
