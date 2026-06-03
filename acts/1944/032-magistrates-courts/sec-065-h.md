@@ -1,0 +1,3 @@
+# 65H. Warrant for arrest of judgment debtor
+A warrant for the arrest of a judgment debtor for the purposes of section 65F or, if the judgment debtor is a juristic person, of the director or officer of the juristic person summoned in his or her personal capacity, shall be prepared by the clerk of the court, issued by the court, and executed by the messenger of the court.
+[Section 65H is inserted by Act 63 of 1976. The original version of this section was declared unconstitutional in its entirety by Julius v Commanding Officer, Windhoek Prison & Others; Nel v Commanding Officer, Windhoek Prison & Others 1996 NR 390 (HC), and substituted by Act 1 of 1999.]
