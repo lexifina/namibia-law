@@ -1,0 +1,8 @@
+# 38. Referral to alternative dispute resolution (ADR)
+(1) The managing judge may, at any time in terms of practice directions issued by the Judge-President, either of his or her own initiative or at the request of a party refer any part of the proceeding or any issue to an alternative dispute resolution (ADR) process or in an attempt to resolve that part of the proceeding or issue by way of alternative dispute resolution and towards that end the managing judge must, after hearing the parties -
+(a) give directions concerning terms of reference, where and how, and if not agreed by the parties, by whom such ADR is to be conducted; and
+(b) stipulate the time when it is to be conducted, as well as the time when or within which a report by the conciliator or mediator concerned is to be submitted to court.
+(2) The costs of any ADR procedure referred to in subrule (1) are costs in the cause, unless the parties agree otherwise.
+(3) No further proceedings must take place until an order by the managing judge is made in respect of such ADR procedure based on the report of the conciliator or mediator.
+(4) If the ADR procedure fails to produce a settlement the report referred to in subrule (1)(b) must only state the fact that the settlement discussions have failed, without stating the reason for such failure, except where it is necessary to inform the court for the possible imposition of sanctions contemplated in rule 39(8).
+(5) The managing judge is not obliged to follow the recommendation or conclusion of the conciliator or mediator and he or she may make any order as he or she considers appropriate.

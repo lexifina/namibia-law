@@ -1,0 +1,4 @@
+# 127. Interpretation of oral evidence into official language
+(1) Where evidence in proceedings is given in a language other than the official language of Namibia that evidence must be interpreted by a competent interpreter, sworn to interpret faithfully and to the best of his or her ability into the official language.
+(2) Before a person is employed as an interpreter the court may, if in its opinion it is expedient to do so or if a party on reasonable grounds so desires, satisfy itself as to the competence and integrity of that person after hearing evidence, if the hearing of evidence is reasonable and practicable.
+(3) Where the services of an interpreter are employed in any proceedings the costs, if any, of interpretation are, unless the court otherwise orders, costs in the cause, except that where the interpretation of evidence given in the official language of Namibia is required by the legal practitioner of a party such costs are at such party’s expense.

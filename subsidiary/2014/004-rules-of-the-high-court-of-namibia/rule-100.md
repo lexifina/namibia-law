@@ -1,0 +1,10 @@
+# 100. Absolution from the instance, closing addresses and judgment
+(1) At the close of the case for the plaintiff the defendant may apply for absolution from the instance in which case the -
+(a) defendant or his or her legal practitioner may address the court;
+(b) plaintiff or his or her legal practitioner may reply; and
+(c) defendant or his or her legal practitioner may thereafter reply to any matter arising out of the address of the plaintiff or his or her legal practitioner.
+(2) If absolution from the instance is not applied for or has been refused and the defendant has not closed his or her case the defendant or his or her legal practitioner may briefly outline the facts intended to be proved and the defendant may then proceed to the proof thereof.
+(3) The presiding judge may, at the conclusion of the evidence in trial actions, confer with the legal practitioners in his or her chambers as to the form and duration of the addresses to be submitted in court.
+(4) After the cases on both sides are closed the plaintiff or one or more legal practitioners representing the plaintiff may address the court and the defendant or one or more legal practitioners representing the defendant may do likewise after which the plaintiff or one legal practitioner only representing the plaintiff may reply to any matter arising out of the address of the defendant or his or her legal practitioner.
+(5) After the conclusion of addresses by the parties or their legal practitioners the presiding judge may immediately deliver his or her judgment or decision or reserve delivery of the judgment or decision in which case he or she must announce or inform the parties of the intended time and date of delivery of judgment and postpone the matter to such date and time.
+(6) In an action in which any causes of action or parties have been joined in accordance with these rules the presiding judge may, at the conclusion of the trial, give such judgment in favour of such of the parties as is or are entitled to relief or grant absolution from the instance.

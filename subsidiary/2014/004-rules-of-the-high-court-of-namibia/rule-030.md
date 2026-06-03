@@ -1,0 +1,5 @@
+# 30. Appointment of court expert
+(1) The court may, on application made to it by any party to a case, appoint an expert referred to in this rule and rule 31 as ‘court expert’ to report on certain matters in which case the provisions of this rule apply.
+(2) If after an application has been made under subrule (1), the court is satisfied that in any cause or matter a question that requires the services of an expert witness arises, the court may appoint an independent person as a court expert or if more than one question arises, two or more experts to inquire into and report on any question of fact or opinion not involving questions of law or of construction of a contract or law.
+(3) A court expert in a cause or matter must where possible be a person accepted as such by the parties and failing such acceptance is nominated by the court.
+(4) A question to be submitted to the court expert and an instruction, if any, to be given to the expert must, failing agreement between the parties in respect thereof, be settled by the court.

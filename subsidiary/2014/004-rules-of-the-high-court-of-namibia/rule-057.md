@@ -1,0 +1,7 @@
+# 57. Exception
+(1) Where a pleading is vague and embarrassing or lacks averments which are necessary to sustain an action or a defence, the opposing party may deliver an exception thereto within the period allowed for the purpose in the case plan order or in the absence of provision for such period, within such time as directed by the managing judge or the court for such purpose on directions in terms of rule 32(4) being sought by the party wishing to except.
+(2) Where a party intends to take an exception that a pleading is vague and embarrassing he or she must, within 10 days of the period allowed to do so, by notice afford his or her opponent the opportunity of removing the cause of complaint.
+(3) The party excepting must within 10 days from the date on which a reply to the notice referred to in subrule (2) is received or after the date on which reply is due, deliver his or her exception.
+(4) If a party excepts to a pleading the managing judge must give directions when the exception will be heard and give such other directions as the managing judge considers proper or appropriate.
+(5) Where an exception is taken to a pleading the grounds on which the exception is founded must be clearly and concisely stated.
+(6) Where an exception is taken to a pleading on the grounds that such pleading lacks the averments which are necessary to sustain an action or defence, no plea, replication or other pleading over is necessary.
