@@ -5,3 +5,4 @@
 (b) minimizing risk and combating of fraud; and
 (c) effective administration of the place contemplated in subsection (1),
 enter into a memorandum of understanding with a government office, ministry or agency of Namibia, relating to the exchange of information received in the context of the movement or storage of goods and as a result of any control.
+[section 6B inserted by Act 17 of 2016]

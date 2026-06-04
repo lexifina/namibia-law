@@ -13,9 +13,10 @@
 (a) by allowing the place to be used by the state or country as a place of entry or exit in accordance with the legislation of that state or country -
 (i) through which vehicles may pass from or to that state or country;
 (ii) through which goods may pass from or to that state or country;
-(iii) where goods may be declared and processed for that state or country's custom purposes;
+(iii) where goods may be declared and processed for that state or country’s custom purposes;
 (iv) through which persons may pass from or to that state or country; and
 (b) by allowing customs officials of that state or country, at the place -
 (i) to carry out customs procedures and customs controls in respect of goods and persons in accordance with the legislation of that state or country; and
 (ii) to apply and enforce the legislation of that state or country.
-(4) If the place of entry or exit for Namibia is at a location in the state or country contemplated in subsection (1), that state or country must have provisions similar to the provisions in Namibia's customs controls and customs procedure to allow the customs and excise office to operate in that state or country.
+(4) If the place of entry or exit for Namibia is at a location in the state or country contemplated in subsection (1), that state or country must have provisions similar to the provisions in Namibia’s customs controls and customs procedure to allow the customs and excise office to operate in that state or country.
+[section 6A inserted by Act 17 of 2016]

@@ -9,3 +9,4 @@
 (c) the manner in which its originator was identified; and
 (d) any other relevant factor.
 (4) An electronic communication made by a person in the ordinary course of business, or a copy or printout of or an extract from such electronic communication certified to be correct by an individual in the service of such person, is on its mere production in any civil, criminal, administrative or disciplinary proceedings under any law, the rules of a self-regulatory organisation or any other law or the common law, admissible in evidence against any person and rebuttable proof of the facts contained in such record, copy, printout or extract.
+[section 5C inserted by Act 17 of 2016]
