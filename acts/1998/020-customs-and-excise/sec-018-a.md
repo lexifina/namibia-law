@@ -8,3 +8,4 @@
 (b) The Customs may also examine goods contemplated in paragraph (a) and take samples where it is still possible for them to do so.
 (c) Inspections in terms of this section may be carried out at the premises of the holder of the goods, his or her agent, or any other person directly or indirectly involved in those operations in a business capacity or of any other person in possession of those documents and information for business purposes.
 (5) In carrying out customs controls, the Customs shall limit its interventions to the minimum necessary to ensure the application of the customs legislation.
+[section 18A inserted by Act 17 of 2016]

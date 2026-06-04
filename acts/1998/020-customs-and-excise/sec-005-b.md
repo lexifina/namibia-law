@@ -8,3 +8,4 @@
 (b) customs and excise office may accept the payment in cash or in another form determined by the Commissioner or the information, declaration, report, application, document or communication in paper form within such period and at such place as the Commissioner may determine.
 (4) Irrespective of whether an application for a license, permit or approval is, in terms of this Act, submitted manually or electronically, the Commissioner, on approval of an application, may issue the license, permit or approval electronically.
 (5) If any person is liable for any payment in terms of this Act, the Commissioner may accept or receive such payment electronically in the form determined by the Commissioner.
+[section 5B inserted by Act 17 of 2016]

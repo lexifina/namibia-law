@@ -21,3 +21,4 @@
 (ii) has been convicted of an offence under this Act or an offence in terms of any other legislation in which dishonesty is an element; or
 (c) at the request of the holder of the registration status.
 (8) A person granted the status of an authorised economic operator status is not absolved from complying with this Act.
+[section 18B inserted by Act 17 of 2016]
