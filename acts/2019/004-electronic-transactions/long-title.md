@@ -1,0 +1,2 @@
+# Long title
+To provide for a general framework for the promotion of the use of electronic transactions in the Republic of Namibia; to provide for the legal recognition of electronic transactions; to provide for the admission of electronic evidence; to provide for consumer protection in electronic commerce; to regulate the liability of service providers for actions of their clients; and to provide for matters incidental thereto.
