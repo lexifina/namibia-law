@@ -1,0 +1,3 @@
+# Long title
+To provide for the establishment of the Namibia Students Financial Assistance Fund; to provide for the management and control of the said Fund by the Namibia Students Financial Assistance Fund Selection and Advisory Board; to provide for the constitution of the said Board; to define the powers, duties and functions of the said Board; to empower the Minister to establish by regulation a policy framework for the granting of financial assistance to eligible students at approved institutions of higher education; and to provide for matters incidental thereto.
+[The long title is substituted by Act 1 of 2025.]
