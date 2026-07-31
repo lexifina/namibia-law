@@ -1,0 +1,15 @@
+# 20. Report by accountant
+(1) Every firm shall at its expense once in each calendar year, and at such other times as the Council may require, appoint an accountant, subject to subrule 20(2), to discharge the duties assigned to him or her in terms of subrule 20(5) to audit the firm’s trust accounts for compliance with the Act and the Rules.
+(2) Subject to rule 20A, a firm shall, in terms of subrule (1), only appoint as its accountant a person who is a practicing accountant in private practice and who is registered as such under the Public Accountants’ and Auditors’ Act, 1951 (Act No. 51 of 1951
+[Subrule (2) is substituted by General Notice 385/2007.]
+(3) A firm shall allow an accountant appointed under subrule 20(1) access to such of its records as the accountant may consider necessary to examine for the purposes of discharging his or her duties under subrule 20(5) and shall furnish the accountant with any authority which may be required to enable him or her to obtain such information, certificates or other evidence as he or she may reasonably require for such purposes.
+(4) A firm shall ensure that the report to be furnished by an accountant in terms of subrule 20(5) is so furnished within the required time, but the Council may in its discretion and on such conditions as it may stipulate, on written application by a firm relating to a particular report, condone a failure by that firm to comply with this requirement.
+(5) Every accountant who has accepted an appointment in terms of subrule 20(1) shall -
+(a) within 6 months of the annual closing of the accounting records of the firm concerned, or at such other times as the Council may require, furnish the Council with a report on whether the firm has complied with the provisions of the Act and these Rules pertaining to trust accounts;
+(b) without delay report in writing directly to the Council if, at any time during the discharge of his or her functions and duties under this Rule -
+(i) it comes to his or her attention that at any date the total of the balance shown on the trust account in the accounting records of the firm exceeds the total amount of the funds in its trust banking account, its trust investment account or its trust cash account and further report the reason for such discrepancy;
+[Subparagraph (i) is substituted by General Notice 385/2007.]
+(ii) any material queries regarding its accounting records which he or she has raised with the firm have not been dealt with to his or her satisfaction;
+(iii) any reasonable request made by him or her for access to its records or for any authority referred to in subrule 20(3) has not been met to his or her satisfaction.
+(6) A copy of each report of an accountant under subrule 20(5)(a) or (b) shall be sent by the accountant to the firm concerned.
+(7) If a firm fails to submit the required audit report within 6 months after the firm’s financial year-end, the Council of the Law Society may, in the absence of a valid reason and/or extra-ordinary circumstance which gave rise to the late filing, impose a penalty upon such firm which shall not exceed an amount ofN$10 000-00.
