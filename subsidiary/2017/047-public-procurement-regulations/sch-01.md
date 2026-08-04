@@ -1,0 +1,4 @@
+# Annexure 4A
+STANDARD RATES FOR THE PURCHASE OF BIDDING DOCUMENTS (Regulation 33A)
+Column 1 Procurement Methods Column 2 Fee to be charged for bidding document All Methods listed under Section 27(1) and 64(2) except Open Advertised Bidding Free Open Advertised Bidding - Procurement contracts with an estimated value not exceeding N$1 000 000.00 N$100.00 - Procurement contracts with an estimated value above N$1 000 000.00 and not exceeding N$20 000 000.00 N$300.00 - Procurement contracts with an estimated value above N$20 000 000.00 and not exceeding N$100 000 000.00 N$600.00 - Procurement contracts with an estimated value above N$100 000 000.00 and not exceeding N$500 000 000.00 N$1 000.00 - Procurement contracts with an estimated value above N$500 000 000.00 and not exceeding N$2 000 000 000.00 N$3 000.00 - Procurement contracts with an estimated value above N$2 000 000 000.00 N$6 000.00
+[Annexure 4B is inserted by GN 78/2018.]
