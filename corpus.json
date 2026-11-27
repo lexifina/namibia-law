@@ -1,0 +1,26 @@
+{
+  "corpus": "na/national/acts",
+  "name": "Namibian law: the Constitution, Acts, Ordinances, Proclamations and regulations of Namibia",
+  "label": "Namibia",
+  "language": "en",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-basis",
+      "Source",
+      "Kind"
+    ],
+    "time": "12:00 Africa/Windhoek"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the enacting law for a law LAC lists no amendment to; else the publisher",
+  "citation": {
+    "file": "((?:acts|ordinances|proclamations|subsidiary)/[0-9]{4}/[^/]+|constitution)/(?:sec|art|reg|rule)-0*([0-9]+[a-z-]*)\\.md",
+    "cites": "(^|[^0-9])(section|s\\.?|regulation|article) ?{n}\\b"
+  },
+  "sources": [
+    "https://namiblii.org (archived copies)",
+    "https://www.lac.org.na/index.php/laws/"
+  ]
+}

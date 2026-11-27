@@ -13,6 +13,14 @@ Attribution:
 The texts may be used only for non-commercial purposes. This repository is private; whether and how it
 may be published is the owner's decision under these terms.
 
+Further legal texts come from the Legal Assistance Centre (Windhoek), annotated statutes, regulations and
+rules prepared from the Government Gazettes, https://www.lac.org.na/index.php/laws/, retrieved 2026-11-27.
+The laws themselves are the official legislative texts of Namibia. LAC's site states
+"Copyright 2026. Legal Assistance Centre. All Rights Reserved." and names no licence; LAC publishes the
+annotated statutes "to enhance public access to the laws in force in Namibia, by providing a free
+database". LAC's own notes and annotations, kept in the README files and in square brackets in the text,
+remain LAC's. Neither LAC nor NamibLII endorses this repository.
+
 Changes made by Lexifina: each version was converted to one Markdown file per provision, one paragraph per
 line; spacing, quotes and dashes were normalised; editorial notes, Part and Chapter headings were left out;
 and the versions were arranged as git commits credited to the laws NamibLII names for each change.
