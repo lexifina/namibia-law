@@ -87,3 +87,12 @@ Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
+## 2026-11-27: Legal Assistance Centre texts and the type/year layout
+
+- The six NamibLII act folders were moved, in one pure-rename commit, to `acts/<year>/<NNN>-<slug>/` (`labour/` to `acts/2007/011-labour/`, and so on); the Constitution stays in `constitution/`. `tools/` and `data/versions.json` still name the old folders.
+- The build is Lexifina's build scripts (`na_fetch.py`, `na_parse.py`, `na_build.py`).
+- Text: the PDF's own text layer (Word-made, not scanned); no OCR. Running heads are removed, paragraphs rejoined, each section, regulation or schedule written to its own file; Part and Chapter headings are left out; LAC's bracketed notes are kept.
+- Dates: the latest commencement day in LAC's note above the text ("brought into force on ... by GN ...", "came into force on date of publication: ..."), quoted in `In-force-basis:`. Amendments LAC says are not yet in force are not in its text. Held (`data/held.json`): laws not in force, laws whose note gives no day, and laws whose note names a later amending law without a day.
+- A law already held from NamibLII gets LAC's text only when LAC's day is later (the Customs and Excise Act); otherwise the NamibLII history stands (the Constitution, Labour, Companies, Income Tax and VAT Acts).
+- Commits: one per law, author the law itself when LAC lists no amendment, else the publisher; trailers `Source-status: secondary copy (Legal Assistance Centre ...)`, `Text-source: publisher text layer`, `Source-sha256`.
+- Not used: NamibLII live, e-Justice (ejustice.moj.na does not resolve), moj.gov.na (bad TLS certificate), parliament.na (no Acts; it refers readers to LAC and NamibLII).
