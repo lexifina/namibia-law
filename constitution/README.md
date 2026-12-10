@@ -168,3 +168,5 @@ Constitution · 1 versions, from 2014-10-13 (latest in force: 2014-10-13) · <ht
 | Schedule 6 | [sch-06.md](sch-06.md) | 0 |  |
 | Schedule 7 | [sch-07.md](sch-07.md) | 0 |  |
 | Schedule 8 | [sch-08.md](sch-08.md) | 0 |  |
+
+Notes: notes.json holds the Legal Assistance Centre's annotations to the Constitution (amending Acts, their commencement and editorial remarks), one entry per bracketed note, by Article or Schedule.
